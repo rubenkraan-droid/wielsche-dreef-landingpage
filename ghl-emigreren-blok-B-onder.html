@@ -1,0 +1,60 @@
+<div class="wdp">
+<!-- ===================== WAT GEBEURT ER NA VERZENDEN ===================== -->
+<section class="sec na">
+  <div class="wrap">
+    <p class="eyebrow">Wat gebeurt er na uw aanvraag</p>
+    <h2>Rustig, duidelijk en zonder druk</h2>
+    <div class="na-stappen">
+      <div class="na-stap"><span class="cirkel">1</span><p>U ontvangt direct de brochure per e-mail. Kijk ook even in uw spam- of reclamemap.</p></div>
+      <div class="na-stap"><span class="cirkel">2</span><p>Binnen &eacute;&eacute;n werkdag neemt een adviseur contact met u op, ook via WhatsApp als u in het buitenland bent.</p></div>
+      <div class="na-stap"><span class="cirkel">3</span><p>Wilt u niet verder, dan laten we het daarbij. U zit nergens aan vast.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<div class="streep"><span class="s1"></span><span class="s2"></span><span class="s3"></span><span class="s4"></span><span class="s5"></span></div>
+<footer class="foot">
+  <div class="wrap">
+    <p class="wm">De Wielsche Dreef</p>
+    <p>Verkoop door Recraparcs. Recreatiepark De Wielsche Dreef, Eck en Wiel, gemeente Buren.</p>
+    <p>Prijzen, afbeeldingen en beschikbaarheid zijn onder voorbehoud. Aan deze pagina kunnen geen rechten worden ontleend. Deze pagina is geen fiscaal advies. Een vakantievilla op De Wielsche Dreef is bestemd voor recreatief gebruik tot maximaal 90 dagen per jaar. Permanente bewoning is niet toegestaan.</p>
+  </div>
+</footer>
+
+<!-- ===================== STICKY MOBIEL ===================== -->
+<div class="sticky">
+  <a href="#brochure" class="btn btn-goud">Ontvang de brochure</a>
+</div>
+
+<!-- ===================== LIGHTBOX  (klikbare galerij, net als de Fase 2-pagina) ===================== -->
+<div class="wdp-lightbox" id="wdp-lightbox" role="dialog" aria-modal="true" aria-label="Vergrote weergave">
+  <button class="lb-sluit" aria-label="Sluiten">&times;</button>
+  <button class="lb-vorige" aria-label="Vorige">&#8249;</button>
+  <button class="lb-volgende" aria-label="Volgende">&#8250;</button>
+  <img src="" alt="" />
+  <p class="lb-bijschrift"></p>
+</div>
+<script>
+(function(){
+  var lb=document.getElementById('wdp-lightbox');
+  if(!lb) return;
+  var img=lb.querySelector('img'), cap=lb.querySelector('.lb-bijschrift');
+  var reeks=[], index=0, herkomst=null;
+  function toon(i){index=(i+reeks.length)%reeks.length; img.classList.remove('lb-zoom'); img.src=reeks[index].src; img.alt=reeks[index].titel; cap.textContent=reeks[index].titel;}
+  function openReeks(items,start,bron){if(!items.length)return; reeks=items; herkomst=bron; toon(start); lb.setAttribute('open',''); document.body.style.overflow='hidden'; lb.querySelector('.lb-sluit').focus();}
+  function sluit(){lb.removeAttribute('open'); document.body.style.overflow=''; if(herkomst)herkomst.focus();}
+  function openFac(groep,el){var nodes=[].slice.call(document.querySelectorAll('.fac-item[data-groep="'+groep+'"]')); var items=nodes.map(function(f){return {src:f.dataset.groot,titel:f.dataset.titel};}); openReeks(items,nodes.indexOf(el),el);}
+  document.querySelectorAll('.fac-item').forEach(function(el){el.addEventListener('click',function(){openFac(el.dataset.groep,el);}); el.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault(); openFac(el.dataset.groep,el);}});});
+  document.querySelectorAll('.woning-card[data-fotos]').forEach(function(kaart){var start=function(){openReeks(JSON.parse(kaart.dataset.fotos),0,kaart);}; kaart.addEventListener('click',start); kaart.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault(); start();}});});
+  document.querySelectorAll('.wdp img').forEach(function(im){if(im.closest('.wdp-lightbox')||im.closest('.fac-item')||im.closest('.woning-card'))return; im.style.cursor='zoom-in'; im.setAttribute('tabindex','0'); im.setAttribute('role','button'); function z(){openReeks([{src:im.currentSrc||im.src,titel:im.alt||''}],0,im);} im.addEventListener('click',z); im.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault(); z();}});});
+  lb.querySelector('.lb-sluit').addEventListener('click',sluit);
+  lb.querySelector('.lb-vorige').addEventListener('click',function(e){e.stopPropagation(); toon(index-1);});
+  lb.querySelector('.lb-volgende').addEventListener('click',function(e){e.stopPropagation(); toon(index+1);});
+  img.addEventListener('click',function(e){e.stopPropagation(); img.classList.toggle('lb-zoom');});
+  lb.addEventListener('click',function(e){if(e.target===lb)sluit();});
+  document.addEventListener('keydown',function(e){if(!lb.hasAttribute('open'))return; if(e.key==='Escape')sluit(); if(e.key==='ArrowLeft')toon(index-1); if(e.key==='ArrowRight')toon(index+1);});
+})();
+</script>
+
+</div><!-- /.wdp -->
