@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Emigreren zonder Nederland te verliezen &middot; De Wielsche Dreef</title>
+<!--
+  ================================================================
+  LANDINGPAGINA  De Wielsche Dreef  |  ICP 2 "De tweelander"
+  Angle: Terugkomen  |  Doel: brochure aanvragen (2e: videogesprek)
+  Bron-tag formulier: ICP2 Terugkomen
+  GHL-LEVERING: alles onder .wdp is 1 codeblok. Formulier (#brochure)
+  is een PLACEHOLDER; daar komt het GHL-formulier. Wil je 2 blokken,
+  knip dan bij de markering "GHL BLOK 2" verderop.
+  Beelden via absolute github.io / dewielschedreef.nl URL's.
+  ================================================================
+-->
+<style>
+/* ---- Noe Display (koppen) ---- */
+@font-face{
+  font-family:'Noe Display';
+  src:url('https://rubenkraan-droid.github.io/wielsche-dreef-landingpage/fonts/noe-display-medium.otf') format('opentype');
+  font-weight:500;font-style:normal;font-display:swap;
+}
+
+/* ================= WDP SCOPE ================= */
+.wdp{
+  --teal:#18403D; --teal-deep:#102E2C;
+  --goud:#D4A156; --mint:#CFE7E5; --groen:#0A7C73;
+  --terra:#BE5748; --blauw:#284284;
+  --grond:#FAF9F6; --tekst:#2B3634; --wit:#FFFFFF;
+  --maxw:1120px;
+  font-family:"Helvetica Neue",Arial,sans-serif;
+  font-size:17px; line-height:1.6; color:var(--tekst);
+  background:var(--grond);
+  -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+}
+.wdp *{box-sizing:border-box; margin:0; padding:0;}
+.wdp img{max-width:100%; display:block;}
+.wdp h1,.wdp h2,.wdp h3,.wdp .serif{
+  font-family:'Noe Display',"Source Serif 4",Georgia,serif;
+  font-weight:500; line-height:1.1; letter-spacing:-.01em;
+}
+.wdp a{color:var(--groen); text-decoration:none;}
+.wdp .wrap{max-width:var(--maxw); margin:0 auto; padding:0 20px;}
+.wdp .sec{padding:56px 0;}
+
+/* ---- knoppen ---- */
+.wdp .btn{
+  display:inline-block; background:var(--groen); color:var(--wit);
+  font:600 17px/1 "Helvetica Neue",Arial,sans-serif;
+  padding:17px 30px; border-radius:4px; min-height:52px;
+  border:0; cursor:pointer; text-align:center; transition:background .15s;
+}
+.wdp .btn:hover{background:#0b665f;}
+.wdp .btn-goud{background:var(--goud); color:var(--teal-deep);}
+.wdp .btn-goud:hover{background:#c69244;}
+.wdp .btn-ghost{background:transparent; color:var(--wit); border:1.5px solid rgba(255,255,255,.55);}
+.wdp .vrijblijvend{font-size:14px; color:#6c7a77; margin-top:12px;}
+.wdp .hero .vrijblijvend{color:rgba(255,255,255,.75);}
+
+/* ---- 5-kleuren streep ---- */
+.wdp .streep{display:flex; height:7px; width:100%;}
+.wdp .streep span{flex:1 1 20%;}
+.wdp .streep .s1{background:var(--goud);}
+.wdp .streep .s2{background:var(--terra);}
+.wdp .streep .s3{background:var(--mint);}
+.wdp .streep .s4{background:var(--groen);}
+.wdp .streep .s5{background:var(--blauw);}
+
+/* ---- HERO ---- */
+.wdp .hero{background:var(--teal); color:var(--wit);}
+.wdp .hero-top{display:flex; align-items:center; justify-content:space-between; padding:18px 0;}
+.wdp .wordmark{font-family:'Noe Display',Georgia,serif; font-size:21px; color:var(--wit); letter-spacing:.01em;}
+.wdp .hero-grid{display:grid; grid-template-columns:1fr; gap:26px; padding:8px 0 44px;}
+.wdp .hero h1{font-size:34px; margin-bottom:14px;}
+.wdp .hero .sub{font-size:19px; color:rgba(255,255,255,.88); margin-bottom:22px; max-width:30em;}
+.wdp .vinkjes{list-style:none; display:grid; gap:11px; margin:0 0 26px;}
+.wdp .vinkjes li{display:flex; align-items:flex-start; gap:11px; font-size:16.5px;}
+.wdp .vinkjes .vink{flex:none; width:22px; height:22px; margin-top:1px;}
+.wdp .hero-foto{border-radius:6px; overflow:hidden; box-shadow:0 18px 40px rgba(0,0,0,.28);}
+.wdp .hero-foto img{width:100%; height:100%; object-fit:cover; aspect-ratio:4/3;}
+
+/* ---- sectie-koppen ---- */
+.wdp .eyebrow{font:600 13px/1 "Helvetica Neue",Arial,sans-serif; letter-spacing:.14em; text-transform:uppercase; color:var(--groen); margin-bottom:14px;}
+.wdp .hero .eyebrow{color:var(--goud);}
+.wdp h2{font-size:28px; margin-bottom:16px;}
+.wdp .lead{font-size:19px; max-width:42em;}
+
+/* ---- herkenning ---- */
+.wdp .herken{background:var(--wit);}
+.wdp .herken p{font-size:20px; max-width:40em; margin-bottom:14px;}
+
+/* ---- stappen ---- */
+.wdp .stappen{display:grid; grid-template-columns:1fr; gap:22px; margin-top:30px;}
+.wdp .stap{background:var(--wit); border:1px solid #e7e2da; border-radius:6px; padding:26px;}
+.wdp .stap .ico{width:42px; height:42px; color:var(--groen); margin-bottom:14px;}
+.wdp .stap h3{font-size:20px; margin-bottom:8px;}
+.wdp .stap .num{font:600 13px/1 "Helvetica Neue",Arial; letter-spacing:.1em; color:var(--goud); text-transform:uppercase; margin-bottom:10px;}
+
+/* ---- tijdlijn ---- */
+.wdp .jaar{background:var(--teal-deep); color:var(--wit);}
+.wdp .jaar h2{color:var(--wit);}
+.wdp .maanden{display:grid; grid-template-columns:repeat(2,1fr); gap:10px; margin-top:26px;}
+.wdp .maand{background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.12); border-radius:5px; padding:13px 14px;}
+.wdp .maand .m{font:600 12px/1 "Helvetica Neue",Arial; letter-spacing:.08em; text-transform:uppercase; color:var(--goud); margin-bottom:6px;}
+.wdp .maand .w{font-size:15px; color:rgba(255,255,255,.9);}
+.wdp .maand.zelf{background:rgba(212,161,86,.18); border-color:rgba(212,161,86,.45);}
+.wdp .jaar .noot{margin-top:18px; font-size:14.5px; color:rgba(255,255,255,.7); max-width:44em;}
+
+/* ---- villa's ---- */
+.wdp .villas{background:var(--mint);}
+.wdp .villa-grid{display:grid; grid-template-columns:1fr; gap:24px; margin-top:28px;}
+.wdp .villa{background:var(--wit); border-radius:8px; overflow:hidden; box-shadow:0 6px 20px rgba(24,64,61,.08);}
+.wdp .villa img{width:100%; height:230px; object-fit:cover;}
+.wdp .villa-body{padding:24px;}
+.wdp .villa .type{font:600 12px/1 "Helvetica Neue",Arial; letter-spacing:.1em; text-transform:uppercase; color:var(--groen); margin-bottom:8px;}
+.wdp .villa h3{font-size:23px; margin-bottom:10px;}
+.wdp .villa ul{list-style:none; display:grid; gap:9px; margin:14px 0 18px;}
+.wdp .villa li{display:flex; gap:9px; font-size:16px; align-items:flex-start;}
+.wdp .villa li .vink{flex:none; width:19px; height:19px; margin-top:2px; color:var(--goud);}
+.wdp .vanaf{font-family:'Noe Display',Georgia,serif; font-size:22px; color:var(--teal);}
+.wdp .ph{background:#fff6e6; border:1px dashed var(--goud); color:#8a6d33; padding:2px 7px; border-radius:3px; font-size:14px; font-family:"Helvetica Neue",Arial;}
+
+/* ---- waarom geen chalet ---- */
+.wdp .waarom-grid{display:grid; grid-template-columns:1fr; gap:18px; margin-top:26px;}
+.wdp .waarom-grid .kaart{background:var(--wit); border-left:4px solid var(--goud); border-radius:4px; padding:20px 22px;}
+.wdp .waarom-grid h3{font-size:18px; margin-bottom:6px;}
+
+/* ---- betuwe ---- */
+.wdp .betuwe{background:var(--wit);}
+.wdp .betuwe-grid{display:grid; grid-template-columns:1fr; gap:26px; align-items:center;}
+.wdp .betuwe img{border-radius:6px; width:100%; height:300px; object-fit:cover;}
+
+/* ---- afstand ---- */
+.wdp .afstand{background:var(--teal); color:var(--wit);}
+.wdp .afstand h2{color:var(--wit);}
+.wdp .afstand ul{list-style:none; display:grid; gap:12px; margin-top:22px; max-width:40em;}
+.wdp .afstand li{display:flex; gap:11px; align-items:flex-start;}
+.wdp .afstand li .vink{flex:none; width:22px; height:22px; color:var(--goud); margin-top:1px;}
+
+/* ---- FAQ ---- */
+.wdp .faq{background:var(--grond);}
+.wdp details{background:var(--wit); border:1px solid #e7e2da; border-radius:6px; margin-bottom:12px; overflow:hidden;}
+.wdp summary{cursor:pointer; list-style:none; padding:18px 22px; font:600 18px/1.3 "Helvetica Neue",Arial; display:flex; justify-content:space-between; gap:16px; align-items:center;}
+.wdp summary::-webkit-details-marker{display:none;}
+.wdp summary .plus{flex:none; width:20px; height:20px; color:var(--groen); transition:transform .2s;}
+.wdp details[open] summary .plus{transform:rotate(45deg);}
+.wdp details .ant{padding:0 22px 20px; font-size:16.5px; color:#44514e;}
+
+/* ---- formulier ---- */
+.wdp .form-sec{background:var(--mint);}
+.wdp .form-card{background:var(--wit); border-radius:8px; padding:30px 26px; max-width:620px; margin:0 auto; box-shadow:0 10px 30px rgba(24,64,61,.1);}
+.wdp .form-card h2{font-size:26px; margin-bottom:8px;}
+.wdp .ghl-slot{border:1px dashed var(--groen); border-radius:6px; padding:22px; background:#f4faf9; color:#3c5a56; font-size:15px; text-align:center;}
+.wdp .form-dummy{display:grid; gap:12px; margin-top:16px;}
+.wdp .form-dummy label{font-size:14px; font-weight:600;}
+.wdp .form-dummy input,.wdp .form-dummy select{width:100%; padding:13px 14px; border:1px solid #cdd6d4; border-radius:4px; font:16px "Helvetica Neue",Arial; min-height:48px;}
+.wdp .video-optie{margin-top:18px; padding:16px; background:#f4faf9; border-radius:6px; font-size:15.5px;}
+
+/* ---- na verzenden ---- */
+.wdp .na{background:var(--wit);}
+.wdp .na-stappen{display:grid; grid-template-columns:1fr; gap:16px; margin-top:24px; max-width:640px;}
+.wdp .na-stap{display:flex; gap:16px; align-items:flex-start;}
+.wdp .na-stap .cirkel{flex:none; width:36px; height:36px; border-radius:50%; background:var(--mint); color:var(--teal); display:flex; align-items:center; justify-content:center; font-weight:700; font-family:'Noe Display',Georgia,serif;}
+
+/* ---- footer ---- */
+.wdp .foot{background:var(--teal-deep); color:rgba(255,255,255,.82); font-size:14px;}
+.wdp .foot .wrap{padding-top:34px; padding-bottom:40px;}
+.wdp .foot .wm{font-family:'Noe Display',Georgia,serif; font-size:20px; color:var(--wit); margin-bottom:12px;}
+.wdp .foot p{margin-bottom:10px; max-width:60em;}
+
+/* ---- sticky mobiel ---- */
+.wdp .sticky{position:fixed; left:0; right:0; bottom:0; z-index:40; background:var(--teal); padding:11px 16px calc(11px + env(safe-area-inset-bottom)); box-shadow:0 -4px 16px rgba(0,0,0,.18); display:none;}
+.wdp .sticky .btn{display:block; width:100%;}
+
+/* ================= DESKTOP ================= */
+@media(min-width:768px){
+  .wdp .sec{padding:76px 0;}
+  .wdp .hero-grid{grid-template-columns:1.05fr .95fr; gap:40px; align-items:center; padding:20px 0 60px;}
+  .wdp .hero h1{font-size:46px;}
+  .wdp h2{font-size:34px;}
+  .wdp .stappen{grid-template-columns:repeat(3,1fr);}
+  .wdp .maanden{grid-template-columns:repeat(4,1fr);}
+  .wdp .villa-grid{grid-template-columns:1fr 1fr;}
+  .wdp .waarom-grid{grid-template-columns:repeat(3,1fr);}
+  .wdp .betuwe-grid{grid-template-columns:1fr 1fr;}
+}
+@media(max-width:767px){
+  .wdp .sticky{display:block;}
+  .wdp .foot .wrap{padding-bottom:84px;}
+}
+/* Beeldstrook direct onder de hero */
+.wdp .beeldstrook{display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:10px;}
+.wdp .beeldstrook img{width:100%; height:230px; object-fit:cover; display:block;}
+/* Klikbare woningkaart + fotohint */
+.wdp .woning-card{cursor:pointer; transition:box-shadow .2s, transform .2s;}
+.wdp .woning-card:hover{box-shadow:0 14px 30px rgba(24,64,61,.17); transform:translateY(-2px);}
+.wdp .woning-card:focus-visible{outline:3px solid var(--goud); outline-offset:3px;}
+.wdp .villa{position:relative;}
+.wdp .foto-hint{position:absolute; top:12px; right:12px; z-index:2; background:rgba(16,46,44,.82); color:#fff; font:600 12px/1 "Helvetica Neue",Arial; padding:7px 11px; border-radius:999px; display:inline-flex; align-items:center; gap:6px;}
+.wdp .foto-hint svg{width:13px; height:13px;}
+/* Parkgrid (klikbare beelden) */
+.wdp .parkgrid{display:grid; grid-template-columns:repeat(auto-fit,minmax(175px,1fr)); gap:10px; margin-top:24px;}
+.wdp .fac-item{position:relative; margin:0; cursor:zoom-in; border-radius:6px; overflow:hidden;}
+.wdp .fac-item img{width:100%; height:190px; object-fit:cover; display:block;}
+.wdp .fac-item figcaption{position:absolute; left:0; right:0; bottom:0; padding:22px 12px 11px; color:#fff; font:600 13px/1.25 "Helvetica Neue",Arial; background:linear-gradient(transparent, rgba(16,46,44,.82));}
+.wdp .fac-item:focus-visible{outline:3px solid var(--goud); outline-offset:2px;}
+/* Lightbox */
+.wdp-lightbox{display:none; position:fixed; inset:0; z-index:99999; background:rgba(16,46,44,.95); align-items:center; justify-content:center;}
+.wdp-lightbox[open]{display:flex;}
+.wdp-lightbox img{max-width:92vw; max-height:78vh; object-fit:contain; border-radius:4px; cursor:zoom-in;}
+.wdp-lightbox img.lb-zoom{max-width:none; max-height:none; width:auto; cursor:zoom-out;}
+.wdp-lightbox .lb-bijschrift{position:absolute; bottom:20px; left:50%; transform:translateX(-50%); color:#fff; font:500 15px/1.3 "Helvetica Neue",Arial; text-align:center; max-width:90%;}
+.wdp-lightbox button{position:absolute; background:rgba(255,255,255,.15); color:#fff; border:0; width:48px; height:48px; border-radius:999px; font-size:26px; line-height:1; cursor:pointer; display:flex; align-items:center; justify-content:center;}
+.wdp-lightbox button:hover{background:rgba(255,255,255,.28);}
+.wdp-lightbox .lb-sluit{top:18px; right:18px;}
+.wdp-lightbox .lb-vorige{left:14px; top:50%; transform:translateY(-50%);}
+.wdp-lightbox .lb-volgende{right:14px; top:50%; transform:translateY(-50%);}
+</style>
+</head>
+<body>
+<div class="wdp">
+
+<!-- ===================== HERO  (droomuitkomst + herkenning advertentie) ===================== -->
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-top">
+      <!-- [BEVESTIGEN: logo-white.svg hier plaatsen] -->
+      <span class="wordmark">De Wielsche Dreef</span>
+    </div>
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow">Vakantievilla in de Betuwe</p>
+        <h1>Emigreren zonder Nederland te verliezen? Koop een vakantiewoning in de Betuwe.</h1>
+        <p class="sub">Een eigen plek om naar terug te komen, verhuurd als u weg bent.</p>
+        <ul class="vinkjes">
+          <li><svg class="vink" viewBox="0 0 24 24" fill="none" stroke="#D4A156" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Maximaal 90 dagen per jaar zelf gebruiken</span></li>
+          <li><svg class="vink" viewBox="0 0 24 24" fill="none" stroke="#D4A156" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Waardeopbouw</span></li>
+          <li><svg class="vink" viewBox="0 0 24 24" fill="none" stroke="#D4A156" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Eigen grond, geen erfpacht</span></li>
+          <li><svg class="vink" viewBox="0 0 24 24" fill="none" stroke="#D4A156" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Onderhoud en schoonmaak geregeld</span></li>
+        </ul>
+        <a href="#brochure" class="btn btn-goud">Ontvang de brochure</a>
+        <p class="vrijblijvend">Vrijblijvend. U zit nergens aan vast.</p>
+      </div>
+      <div class="hero-foto">
+        <!-- BEELD: vrijstaande vakantievilla, gelijkvloers plat dak. -->
+        <img src="https://dewielschedreef.nl/wp-content/uploads/2025/08/De-Wielsche-Dreef-4p-C-scaled.jpg" alt="Vrijstaande vakantievilla op De Wielsche Dreef in de Betuwe" width="800" height="600" />
+      </div>
+    </div>
+  </div>
+  <div class="streep"><span class="s1"></span><span class="s2"></span><span class="s3"></span><span class="s4"></span><span class="s5"></span></div>
+</header>
+
+<!-- ===================== BEELDSTROOK  (droomuitkomst: meteen beeld) ===================== -->
+<div class="beeldstrook">
+  <img src="https://rubenkraan-droid.github.io/wielsche-dreef-landingpage/images/hero-vijver.jpg" alt="Vrijstaande vakantievilla's aan het water op De Wielsche Dreef" loading="lazy" />
+  <img src="https://rubenkraan-droid.github.io/wielsche-dreef-landingpage/images/echt/echt-woonkamer-6L.jpg" alt="Lichte woonkamer met open keuken in een vakantievilla" loading="lazy" />
+  <img src="https://rubenkraan-droid.github.io/wielsche-dreef-landingpage/images/park-drone.jpg" alt="Recreatiepark De Wielsche Dreef vanuit de lucht" loading="lazy" />
+</div>
+
+<!-- ===================== HERKENNING  (probleem in de taal van de doelgroep) ===================== -->
+<section class="sec herken">
+  <div class="wrap">
+    <p class="eyebrow">U staat op het punt te vertrekken</p>
+    <p>U vertrekt naar het buitenland, of u bent dat van plan. U verkoopt of verhuurt uw huis in Nederland en wilt geen vaste woning meer aanhouden die leegstaat en geld kost.</p>
+    <p>En toch wilt u een eigen plek houden om naar terug te komen. Voor de feestdagen, voor de kinderen en kleinkinderen, voor een zomer in Nederland. Een vakantievilla op De Wielsche Dreef is die plek, en hij staat niet leeg als u weg bent.</p>
+  </div>
+</section>
+
+<!-- ===================== ZO WERKT HET  (moeite/risico omlaag, 3 stappen) ===================== -->
+<section class="sec">
+  <div class="wrap">
+    <p class="eyebrow">Zo werkt het</p>
+    <h2>In drie stappen een eigen plek die niet leegstaat</h2>
+    <div class="stappen">
+      <div class="stap">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M9 20v-6h6v6"/></svg>
+        <p class="num">Stap 1</p>
+        <h3>U koopt een vakantievilla op eigen grond</h3>
+        <p>Een vrijstaande nieuwbouwvilla op De Wielsche Dreef in Eck en Wiel. U koopt op eigen grond via appartementsrecht, zonder erfpacht.</p>
+      </div>
+      <div class="stap">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+        <p class="num">Stap 2</p>
+        <h3>U verblijft er zelf, maximaal 90 dagen per jaar</h3>
+        <p>De villa is voor uw eigen vakanties en bezoeken aan Nederland. Permanent wonen is niet toegestaan. U gebruikt de villa maximaal 90 dagen per jaar zelf.</p>
+      </div>
+      <div class="stap">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg>
+        <p class="num">Stap 3</p>
+        <h3>Bent u weg, dan wordt hij verhuurd en onderhouden</h3>
+        <p>De rest van het jaar wordt de villa verhuurd. Verhuur, onderhoud en schoonmaak worden geregeld. U hoeft er zelf niets voor te doen.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== EEN JAAR IN DE PRAKTIJK  (tijdsverloop concreet maken) ===================== -->
+<section class="sec jaar">
+  <div class="wrap">
+    <p class="eyebrow" style="color:var(--goud)">Een jaar in de praktijk</p>
+    <h2>U kiest de periodes, de rest van het jaar werkt de villa voor u</h2>
+    <p class="lead" style="color:rgba(255,255,255,.85)">Een voorbeeld van hoe een jaar eruit kan zien. De gouden maanden gebruikt u zelf.</p>
+    <div class="maanden">
+      <div class="maand"><div class="m">Jan</div><div class="w">Verhuurd</div></div>
+      <div class="maand zelf"><div class="m">Feb</div><div class="w">Zelf, voorjaarsweek</div></div>
+      <div class="maand"><div class="m">Mrt</div><div class="w">Verhuurd</div></div>
+      <div class="maand"><div class="m">Apr</div><div class="w">Verhuurd</div></div>
+      <div class="maand zelf"><div class="m">Mei</div><div class="w">Zelf, paar weken</div></div>
+      <div class="maand"><div class="m">Jun</div><div class="w">Verhuurd</div></div>
+      <div class="maand zelf"><div class="m">Jul</div><div class="w">Zelf, zomer in Nederland</div></div>
+      <div class="maand zelf"><div class="m">Aug</div><div class="w">Zelf, zomer in Nederland</div></div>
+      <div class="maand"><div class="m">Sep</div><div class="w">Verhuurd</div></div>
+      <div class="maand"><div class="m">Okt</div><div class="w">Verhuurd</div></div>
+      <div class="maand"><div class="m">Nov</div><div class="w">Verhuurd</div></div>
+      <div class="maand zelf"><div class="m">Dec</div><div class="w">Zelf, feestdagen</div></div>
+    </div>
+    <p class="noot">Dit is een voorbeeld. U legt uw periodes in overleg met de verhuurorganisatie vast. Er zijn geen beperkingen in het hoogseizoen: ook de zomer en de feestdagen kunt u zelf gebruiken.</p>
+  </div>
+</section>
+
+<!-- ===================== DE VILLA'S  (aanbod, met bewijs per kaart) ===================== -->
+<section class="sec villas">
+  <div class="wrap">
+    <p class="eyebrow">De villa's</p>
+    <h2>Vrijstaande villa's, allemaal op eigen grond</h2>
+    <p class="lead" style="margin-bottom:6px">Ruime villa's met een kap en een extra verdieping, voor 4 of 6 personen. Liever gelijkvloers met plat dak? Er is ook een 2-persoons Extra Luxe Wellness. Vraag ernaar in de brochure. <span class="ph">[BEVESTIGEN: prijs en beschikbaarheid 2-persoons Extra Luxe Wellness]</span></p>
+    <div class="villa-grid">
+      <div class="villa woning-card" tabindex="0" role="button" aria-label="Bekijk 4-persoons Comfort, 3 foto's" data-fotos="[{&quot;src&quot;:&quot;https://dewielschedreef.nl/wp-content/uploads/2025/08/De-Wielsche-Dreef-4p-C-scaled.jpg&quot;,&quot;titel&quot;:&quot;4-persoons Comfort: exterieur&quot;},{&quot;src&quot;:&quot;https://rubenkraan-droid.github.io/wielsche-dreef-landingpage/images/echt/echt-woonkamer-6C-a.jpg&quot;,&quot;titel&quot;:&quot;Woonkamer&quot;},{&quot;src&quot;:&quot;https://rubenkraan-droid.github.io/wielsche-dreef-landingpage/images/echt/echt-keuken-6C-a.jpg&quot;,&quot;titel&quot;:&quot;Keuken&quot;}]">
+        <span class="foto-hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>3 foto's</span>
+        <!-- BEELD: 4-persoons Comfort, exterieur met kap. -->
+        <img src="https://dewielschedreef.nl/wp-content/uploads/2025/08/De-Wielsche-Dreef-4p-C-scaled.jpg" alt="Vrijstaande vakantievilla Comfort voor 4 personen" loading="lazy" />
+        <div class="villa-body">
+          <p class="type">Comfort &middot; 4 personen</p>
+          <h3>4-persoons Comfort</h3>
+          <ul>
+            <li><svg class="vink" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Vrijstaand, met kap en verdieping</span></li>
+            <li><svg class="vink" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>62 m&#178;, terras 16 m&#178;, op eigen grond zonder erfpacht</span></li>
+          </ul>
+          <p class="vanaf">Vanaf &euro; 344.500 <span style="font-size:13px;color:#6c7a77">(excl. btw en inventaris)</span></p>
+        </div>
+      </div>
+      <div class="villa woning-card" tabindex="0" role="button" aria-label="Bekijk 6-persoons Comfort, 3 foto's" data-fotos="[{&quot;src&quot;:&quot;https://dewielschedreef.nl/wp-content/uploads/2025/08/De-Wielsche-Dreef-6p-C-scaled.jpg&quot;,&quot;titel&quot;:&quot;6-persoons Comfort: exterieur&quot;},{&quot;src&quot;:&quot;https://rubenkraan-droid.github.io/wielsche-dreef-landingpage/images/echt/echt-woonkamer-6C-b.jpg&quot;,&quot;titel&quot;:&quot;Woonkamer&quot;},{&quot;src&quot;:&quot;https://rubenkraan-droid.github.io/wielsche-dreef-landingpage/images/echt/echt-keuken-6C-b.jpg&quot;,&quot;titel&quot;:&quot;Keuken&quot;}]">
+        <span class="foto-hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>3 foto's</span>
+        <!-- BEELD: 6-persoons Comfort, exterieur met kap. -->
+        <img src="https://dewielschedreef.nl/wp-content/uploads/2025/08/De-Wielsche-Dreef-6p-C-scaled.jpg" alt="Vrijstaande vakantievilla Comfort voor 6 personen" loading="lazy" />
+        <div class="villa-body">
+          <p class="type">Comfort &middot; 6 personen</p>
+          <h3>6-persoons Comfort</h3>
+          <ul>
+            <li><svg class="vink" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Vrijstaand, met kap en verdieping</span></li>
+            <li><svg class="vink" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>84 m&#178;, terras 20 m&#178;, op eigen grond zonder erfpacht</span></li>
+          </ul>
+          <p class="vanaf">Vanaf &euro; 394.500 <span style="font-size:13px;color:#6c7a77">(excl. btw en inventaris)</span></p>
+        </div>
+      </div>
+      <div class="villa woning-card" tabindex="0" role="button" aria-label="Bekijk 4-persoons Luxe, 3 foto's" data-fotos="[{&quot;src&quot;:&quot;https://dewielschedreef.nl/wp-content/uploads/2025/08/De-Wielsche-Dreef-4p-L-scaled.jpg&quot;,&quot;titel&quot;:&quot;4-persoons Luxe: exterieur&quot;},{&quot;src&quot;:&quot;https://rubenkraan-droid.github.io/wielsche-dreef-landingpage/images/echt/echt-woonkamer-4L.jpg&quot;,&quot;titel&quot;:&quot;Woonkamer&quot;},{&quot;src&quot;:&quot;https://rubenkraan-droid.github.io/wielsche-dreef-landingpage/images/echt/echt-keuken-4L.jpg&quot;,&quot;titel&quot;:&quot;Keuken&quot;}]">
+        <span class="foto-hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>3 foto's</span>
+        <!-- BEELD: 4-persoons Luxe, exterieur met kap. -->
+        <img src="https://dewielschedreef.nl/wp-content/uploads/2025/08/De-Wielsche-Dreef-4p-L-scaled.jpg" alt="Vrijstaande vakantievilla Luxe voor 4 personen" loading="lazy" />
+        <div class="villa-body">
+          <p class="type">Luxe &middot; 4 personen</p>
+          <h3>4-persoons Luxe</h3>
+          <ul>
+            <li><svg class="vink" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Vrijstaand, met kap en verdieping</span></li>
+            <li><svg class="vink" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>80 m&#178;, terras 20 m&#178;, op eigen grond zonder erfpacht</span></li>
+          </ul>
+          <p class="vanaf">Vanaf &euro; 404.500 <span style="font-size:13px;color:#6c7a77">(excl. btw en inventaris)</span></p>
+        </div>
+      </div>
+      <div class="villa woning-card" tabindex="0" role="button" aria-label="Bekijk 6-persoons Luxe, 5 foto's" data-fotos="[{&quot;src&quot;:&quot;https://dewielschedreef.nl/wp-content/uploads/2024/09/De-Wielsche-Dreef-6p-L-scaled.jpg&quot;,&quot;titel&quot;:&quot;6-persoons Luxe: exterieur&quot;},{&quot;src&quot;:&quot;https://rubenkraan-droid.github.io/wielsche-dreef-landingpage/images/echt/echt-woonkamer-6L.jpg&quot;,&quot;titel&quot;:&quot;Woonkamer&quot;},{&quot;src&quot;:&quot;https://rubenkraan-droid.github.io/wielsche-dreef-landingpage/images/echt/echt-keuken-6L.jpg&quot;,&quot;titel&quot;:&quot;Keuken&quot;},{&quot;src&quot;:&quot;https://dewielschedreef.nl/wp-content/uploads/2025/05/6persoonsL-DeWielscheDreef-79-scaled.jpg&quot;,&quot;titel&quot;:&quot;Villa aan het water&quot;},{&quot;src&quot;:&quot;https://dewielschedreef.nl/wp-content/uploads/2025/05/6persoonsL-DeWielscheDreef-77-scaled.jpg&quot;,&quot;titel&quot;:&quot;Eigen terras&quot;}]">
+        <span class="foto-hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>5 foto's</span>
+        <!-- BEELD: 6-persoons Luxe, exterieur met kap. -->
+        <img src="https://dewielschedreef.nl/wp-content/uploads/2024/09/De-Wielsche-Dreef-6p-L-scaled.jpg" alt="Vrijstaande vakantievilla Luxe voor 6 personen" loading="lazy" />
+        <div class="villa-body">
+          <p class="type">Luxe &middot; 6 personen</p>
+          <h3>6-persoons Luxe</h3>
+          <ul>
+            <li><svg class="vink" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Vrijstaand, met kap en verdieping</span></li>
+            <li><svg class="vink" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>86 m&#178;, terras 23 m&#178;, op eigen grond zonder erfpacht</span></li>
+          </ul>
+          <p class="vanaf">Vanaf &euro; 434.500 <span style="font-size:13px;color:#6c7a77">(excl. btw en inventaris)</span></p>
+        </div>
+      </div>
+      <div class="villa woning-card" tabindex="0" role="button" aria-label="Bekijk 4-persoons Extra Luxe Wellness, 2 foto's" data-fotos="[{&quot;src&quot;:&quot;https://dewielschedreef.nl/wp-content/uploads/2025/08/De-Wielsche-Dreef-4p-ELW-scaled.jpg&quot;,&quot;titel&quot;:&quot;Extra Luxe Wellness: exterieur&quot;},{&quot;src&quot;:&quot;https://rubenkraan-droid.github.io/wielsche-dreef-landingpage/images/echt/echt-woonkamer-2ELW.jpg&quot;,&quot;titel&quot;:&quot;Woonkamer&quot;}]">
+        <span class="foto-hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>2 foto's</span>
+        <!-- BEELD: 4-persoons Extra Luxe Wellness, exterieur met kap. -->
+        <img src="https://dewielschedreef.nl/wp-content/uploads/2025/08/De-Wielsche-Dreef-4p-ELW-scaled.jpg" alt="Vrijstaande vakantievilla Extra Luxe Wellness voor 4 personen" loading="lazy" />
+        <div class="villa-body">
+          <p class="type">Extra Luxe Wellness &middot; 4 personen</p>
+          <h3>4-persoons Extra Luxe Wellness</h3>
+          <ul>
+            <li><svg class="vink" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Vrijstaand, met kap, verdieping en eigen wellness</span></li>
+            <li><svg class="vink" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>80 m&#178;, terras 20 m&#178;, op eigen grond zonder erfpacht</span></li>
+          </ul>
+          <p class="vanaf">Vanaf &euro; 447.500 <span style="font-size:13px;color:#6c7a77">(excl. btw en inventaris)</span></p>
+        </div>
+      </div>
+    </div>
+    <div style="margin-top:28px">
+      <a href="#brochure" class="btn">Ontvang de brochure met alle villa's</a>
+      <p class="vrijblijvend">Vrijblijvend. U zit nergens aan vast.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== WAAROM GEEN CHALET  (kans van slagen) ===================== -->
+<section class="sec">
+  <div class="wrap">
+    <p class="eyebrow">Geen vakantiepark-chalet</p>
+    <h2>Vrijstaande nieuwbouw op een park dat al draait</h2>
+    <div class="waarom-grid">
+      <div class="kaart">
+        <h3>Vrijstaande nieuwbouw</h3>
+        <p>Geen chalet. Vrijstaande vakantievilla's, gebouwd volgens de BENG-eisen voor nieuwbouw.</p>
+      </div>
+      <div class="kaart">
+        <h3>Eigen grond, geen erfpacht</h3>
+        <p>U koopt de villa op eigen grond via appartementsrecht. Geen erfpacht, geen jaarlijks canon.</p>
+      </div>
+      <div class="kaart">
+        <h3>Het park draait al</h3>
+        <p>De Wielsche Dreef is sinds juli 2026 open en de verhuur loopt. Geen papieren plan, maar een werkend park.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== DE BETUWE  (droomuitkomst + bereikbaarheid) ===================== -->
+<section class="sec betuwe">
+  <div class="wrap">
+    <p class="eyebrow">Het park en de Betuwe</p>
+    <h2>Rust aan de rivier, dicht bij de Randstad</h2>
+    <p class="lead">Recreatiepark De Wielsche Dreef ligt in Eck en Wiel, gemeente Buren, in de Betuwe aan de Nederrijn. Ruimte, water en rust, en toch snel in Nederland terug wanneer u dat wilt. Tik op een beeld om het te vergroten.</p>
+    <!-- BEELD: echte foto's van park en omgeving (klikbaar in lightbox). -->
+    <div class="parkgrid">
+      <figure class="fac-item" data-groep="park" data-groot="https://rubenkraan-droid.github.io/wielsche-dreef-landingpage/images/park-drone.jpg" data-titel="Het park vanuit de lucht" tabindex="0" role="button" aria-label="Vergroot: het park vanuit de lucht">
+        <img src="https://rubenkraan-droid.github.io/wielsche-dreef-landingpage/images/park-drone.jpg" alt="Recreatiepark De Wielsche Dreef vanuit de lucht" loading="lazy" /><figcaption>Het park vanuit de lucht</figcaption></figure>
+      <figure class="fac-item" data-groep="park" data-groot="https://rubenkraan-droid.github.io/wielsche-dreef-landingpage/images/hero-vijver.jpg" data-titel="Vrijstaande villa's aan het water" tabindex="0" role="button" aria-label="Vergroot: villa's aan het water">
+        <img src="https://rubenkraan-droid.github.io/wielsche-dreef-landingpage/images/hero-vijver.jpg" alt="Vrijstaande vakantievilla's aan het water" loading="lazy" /><figcaption>Villa's aan het water</figcaption></figure>
+      <figure class="fac-item" data-groep="park" data-groot="https://rubenkraan-droid.github.io/wielsche-dreef-landingpage/images/villa-aan-water-breed.jpg" data-titel="Villa aan de waterkant" tabindex="0" role="button" aria-label="Vergroot: villa aan de waterkant">
+        <img src="https://rubenkraan-droid.github.io/wielsche-dreef-landingpage/images/villa-aan-water-breed.jpg" alt="Vakantievilla aan de waterkant op het park" loading="lazy" /><figcaption>Aan de waterkant</figcaption></figure>
+      <figure class="fac-item" data-groep="park" data-groot="https://rubenkraan-droid.github.io/wielsche-dreef-landingpage/images/omgeving/nederrijn.jpg" data-titel="De Nederrijn bij Eck en Wiel" tabindex="0" role="button" aria-label="Vergroot: de Nederrijn">
+        <img src="https://rubenkraan-droid.github.io/wielsche-dreef-landingpage/images/omgeving/nederrijn.jpg" alt="De Nederrijn in de Betuwe bij Eck en Wiel" loading="lazy" /><figcaption>De Nederrijn</figcaption></figure>
+      <figure class="fac-item" data-groep="park" data-groot="https://rubenkraan-droid.github.io/wielsche-dreef-landingpage/images/omgeving/fruit.jpg" data-titel="Fruitboomgaarden in de Betuwe" tabindex="0" role="button" aria-label="Vergroot: fruitboomgaarden in de Betuwe">
+        <img src="https://rubenkraan-droid.github.io/wielsche-dreef-landingpage/images/omgeving/fruit.jpg" alt="Fruitboomgaarden in de Betuwe" loading="lazy" /><figcaption>De Betuwe in bloei</figcaption></figure>
+      <figure class="fac-item" data-groep="park" data-groot="https://rubenkraan-droid.github.io/wielsche-dreef-landingpage/images/buitenterras.jpg" data-titel="Eigen terras bij de villa" tabindex="0" role="button" aria-label="Vergroot: eigen terras bij de villa">
+        <img src="https://rubenkraan-droid.github.io/wielsche-dreef-landingpage/images/buitenterras.jpg" alt="Eigen terras bij een vakantievilla" loading="lazy" /><figcaption>Uw eigen terras</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== REGELEN VANUIT HET BUITENLAND  (moeite/risico omlaag) ===================== -->
+<section class="sec afstand">
+  <div class="wrap">
+    <p class="eyebrow" style="color:var(--goud)">Ook te regelen vanuit het buitenland</p>
+    <h2>U hoeft hier niet voor in Nederland te zijn</h2>
+    <ul>
+      <li><svg class="vink" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Kennismaken kan via een videogesprek, u hoeft niet over te komen.</span></li>
+      <li><svg class="vink" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>De aankoop en de notaris kunnen grotendeels op afstand.</span></li>
+      <li><svg class="vink" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Voor verhuur, onderhoud en schoonmaak hoeft u niet in Nederland te zijn. Dat wordt geregeld.</span></li>
+    </ul>
+    <div style="margin-top:26px">
+      <a href="#brochure" class="btn btn-goud">Ontvang de brochure</a>
+      <p class="vrijblijvend">Vrijblijvend. U zit nergens aan vast.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FAQ  (bezwaren wegnemen) ===================== -->
+<section class="sec faq">
+  <div class="wrap">
+    <p class="eyebrow">Veelgestelde vragen</p>
+    <h2>De vragen die kopers in uw situatie stellen</h2>
+    <div style="margin-top:24px">
+      <details>
+        <summary>Kan ik er permanent wonen?<svg class="plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <div class="ant">Nee. Een vakantievilla op De Wielsche Dreef is voor eigen gebruik tot maximaal 90 dagen per jaar. Permanent wonen is niet toegestaan. De rest van het jaar wordt de villa verhuurd.</div>
+      </details>
+      <details>
+        <summary>Hoe zit het met die 90 dagen?<svg class="plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <div class="ant">U mag de villa maximaal 90 dagen per jaar zelf gebruiken. U legt uw periodes in overleg met de verhuurorganisatie vast. Er zijn geen beperkingen in het hoogseizoen: ook de zomer en de feestdagen kunt u zelf gebruiken.</div>
+      </details>
+      <details>
+        <summary>Wat kost de villa per jaar aan vaste lasten?<svg class="plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <div class="ant"><span class="ph">[BEVESTIGEN: jaarlijkse kosten, zoals parkbijdrage, verzekering en beheer]</span>. De brochure zet alles op een rij.</div>
+      </details>
+      <details>
+        <summary>Wie verhuurt en onderhoudt de villa?<svg class="plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <div class="ant">Verhuur, onderhoud en schoonmaak worden voor u geregeld. U hoeft er zelf niets voor te doen en hoeft er niet voor in Nederland te zijn.</div>
+      </details>
+      <details>
+        <summary>Kan ik financieren als ik in het buitenland woon?<svg class="plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <div class="ant">Financiering tot 70% is mogelijk. <span class="ph">[BEVESTIGEN: of dit ook geldt voor kopers die in het buitenland wonen]</span></div>
+      </details>
+      <details>
+        <summary>Wat betekent dit fiscaal voor mij?<svg class="plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <div class="ant">Kopen kan priv&eacute; of zakelijk. De fiscale gevolgen verschillen per situatie en per woonland. Laat u daarover adviseren door uw eigen adviseur. Deze pagina is geen fiscaal advies.</div>
+      </details>
+      <details>
+        <summary>Kan ik de villa later weer verkopen?<svg class="plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <div class="ant">Ja. U bent eigenaar van de villa en de grond en kunt die weer verkopen. <span class="ph">[BEVESTIGEN: eventuele voorwaarden bij doorverkoop]</span></div>
+      </details>
+      <details>
+        <summary>Wat gebeurt er na mijn aanvraag?<svg class="plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <div class="ant">U ontvangt direct de brochure per e-mail. Binnen &eacute;&eacute;n werkdag neemt een adviseur contact met u op, ook via WhatsApp als u in het buitenland bent. Wilt u niet verder, dan laten we het daarbij.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- GHL BLOK 2  (hier knippen als je 2 blokken wilt: formulier staat tussen blok 1 en blok 2) -->
+
+<!-- ===================== FORMULIER  (#brochure) ===================== -->
+<section class="sec form-sec" id="brochure">
+  <div class="wrap">
+    <div class="form-card">
+      <h2>Ontvang de brochure</h2>
+      <p style="margin-bottom:18px">Met de twee villatypes, de plattegronden en hoe het kopen en verhuren werkt.</p>
+
+      <!--
+        GHL-FORMULIER KOMT HIER.
+        Velden: Voornaam, Achternaam, E-mail, Telefoon (met landcode),
+                Keuzeveld "Waar woont u nu?" -> opties: In Nederland | Al in het buitenland
+        Verborgen veld: bron = "ICP2 Terugkomen"
+        UTM: utm_source/medium/campaign/content/term doorgeven aan het formulier (verborgen velden).
+        [BEVESTIGEN: GHL-formuliernaam]
+      -->
+      <div class="ghl-slot">
+        GHL-formulier (embed) komt hier
+        <div class="form-dummy" aria-hidden="true">
+          <div><label>Voornaam</label><input type="text" disabled placeholder="Voornaam" /></div>
+          <div><label>Achternaam</label><input type="text" disabled placeholder="Achternaam" /></div>
+          <div><label>E-mailadres</label><input type="email" disabled placeholder="naam@voorbeeld.nl" /></div>
+          <div><label>Telefoon (met landcode)</label><input type="tel" disabled placeholder="+31 6 ..." /></div>
+          <div><label>Waar woont u nu?</label><select disabled><option>In Nederland</option><option>Al in het buitenland</option></select></div>
+        </div>
+      </div>
+
+      <div style="margin-top:18px">
+        <a href="#brochure" class="btn" style="width:100%">Ontvang de brochure</a>
+        <p class="vrijblijvend">Vrijblijvend. U zit nergens aan vast.</p>
+      </div>
+
+      <div class="video-optie">
+        <strong>Liever direct een videogesprek met Willem?</strong><br/>
+        Plan een kennismaking van een half uur, waar u ook woont.
+        <a href="#" rel="nofollow">Kies een moment in de agenda</a>. <span class="ph">[BEVESTIGEN: agendalink]</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== WAT GEBEURT ER NA VERZENDEN ===================== -->
+<section class="sec na">
+  <div class="wrap">
+    <p class="eyebrow">Wat gebeurt er na uw aanvraag</p>
+    <h2>Rustig, duidelijk en zonder druk</h2>
+    <div class="na-stappen">
+      <div class="na-stap"><span class="cirkel">1</span><p>U ontvangt direct de brochure per e-mail. Kijk ook even in uw spam- of reclamemap.</p></div>
+      <div class="na-stap"><span class="cirkel">2</span><p>Binnen &eacute;&eacute;n werkdag neemt een adviseur contact met u op, ook via WhatsApp als u in het buitenland bent.</p></div>
+      <div class="na-stap"><span class="cirkel">3</span><p>Wilt u niet verder, dan laten we het daarbij. U zit nergens aan vast.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<div class="streep"><span class="s1"></span><span class="s2"></span><span class="s3"></span><span class="s4"></span><span class="s5"></span></div>
+<footer class="foot">
+  <div class="wrap">
+    <p class="wm">De Wielsche Dreef</p>
+    <p>Verkoop door Recraparcs. Recreatiepark De Wielsche Dreef, Eck en Wiel, gemeente Buren.</p>
+    <p>Prijzen, afbeeldingen en beschikbaarheid zijn onder voorbehoud. Aan deze pagina kunnen geen rechten worden ontleend. Deze pagina is geen fiscaal advies. Een vakantievilla op De Wielsche Dreef is bestemd voor recreatief gebruik tot maximaal 90 dagen per jaar. Permanente bewoning is niet toegestaan.</p>
+  </div>
+</footer>
+
+<!-- ===================== STICKY MOBIEL ===================== -->
+<div class="sticky">
+  <a href="#brochure" class="btn btn-goud">Ontvang de brochure</a>
+</div>
+
+<!-- ===================== LIGHTBOX  (klikbare galerij, net als de Fase 2-pagina) ===================== -->
+<div class="wdp-lightbox" id="wdp-lightbox" role="dialog" aria-modal="true" aria-label="Vergrote weergave">
+  <button class="lb-sluit" aria-label="Sluiten">&times;</button>
+  <button class="lb-vorige" aria-label="Vorige">&#8249;</button>
+  <button class="lb-volgende" aria-label="Volgende">&#8250;</button>
+  <img src="" alt="" />
+  <p class="lb-bijschrift"></p>
+</div>
+<script>
+(function(){
+  var lb=document.getElementById('wdp-lightbox');
+  if(!lb) return;
+  var img=lb.querySelector('img'), cap=lb.querySelector('.lb-bijschrift');
+  var reeks=[], index=0, herkomst=null;
+  function toon(i){index=(i+reeks.length)%reeks.length; img.classList.remove('lb-zoom'); img.src=reeks[index].src; img.alt=reeks[index].titel; cap.textContent=reeks[index].titel;}
+  function openReeks(items,start,bron){if(!items.length)return; reeks=items; herkomst=bron; toon(start); lb.setAttribute('open',''); document.body.style.overflow='hidden'; lb.querySelector('.lb-sluit').focus();}
+  function sluit(){lb.removeAttribute('open'); document.body.style.overflow=''; if(herkomst)herkomst.focus();}
+  function openFac(groep,el){var nodes=[].slice.call(document.querySelectorAll('.fac-item[data-groep="'+groep+'"]')); var items=nodes.map(function(f){return {src:f.dataset.groot,titel:f.dataset.titel};}); openReeks(items,nodes.indexOf(el),el);}
+  document.querySelectorAll('.fac-item').forEach(function(el){el.addEventListener('click',function(){openFac(el.dataset.groep,el);}); el.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault(); openFac(el.dataset.groep,el);}});});
+  document.querySelectorAll('.woning-card[data-fotos]').forEach(function(kaart){var start=function(){openReeks(JSON.parse(kaart.dataset.fotos),0,kaart);}; kaart.addEventListener('click',start); kaart.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault(); start();}});});
+  document.querySelectorAll('.wdp img').forEach(function(im){if(im.closest('.wdp-lightbox')||im.closest('.fac-item')||im.closest('.woning-card'))return; im.style.cursor='zoom-in'; im.setAttribute('tabindex','0'); im.setAttribute('role','button'); function z(){openReeks([{src:im.currentSrc||im.src,titel:im.alt||''}],0,im);} im.addEventListener('click',z); im.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault(); z();}});});
+  lb.querySelector('.lb-sluit').addEventListener('click',sluit);
+  lb.querySelector('.lb-vorige').addEventListener('click',function(e){e.stopPropagation(); toon(index-1);});
+  lb.querySelector('.lb-volgende').addEventListener('click',function(e){e.stopPropagation(); toon(index+1);});
+  img.addEventListener('click',function(e){e.stopPropagation(); img.classList.toggle('lb-zoom');});
+  lb.addEventListener('click',function(e){if(e.target===lb)sluit();});
+  document.addEventListener('keydown',function(e){if(!lb.hasAttribute('open'))return; if(e.key==='Escape')sluit(); if(e.key==='ArrowLeft')toon(index-1); if(e.key==='ArrowRight')toon(index+1);});
+})();
+</script>
+
+</div><!-- /.wdp -->
+
+<!--
+  ================= BEELDBRIEFING (per sectie het gewenste beeld) =================
+  HERO            : vrijstaande vakantievilla, gelijkvloers plat dak, warm daglicht. Nu: 4p Comfort exterieur (echt). Zonder tekst over de woning.
+  VILLA COMFORT   : 4-persoons Comfort exterieur + (optioneel) echte woonkamer/keuken. Echte foto's staan in Beeldmateriaal/Interieur/Echt/ (echt-woonkamer-6C, echt-keuken-6C) en kunnen gehost worden.
+  VILLA ELW       : 2-persoons Extra Luxe Wellness, exterieur + wellness. Echt: echt-woonkamer-2ELW. [BEELD NODIG: exterieur 2p ELW + wellness-foto]
+  BETUWE          : landschap aan de Nederrijn (nu: images/omgeving/nederrijn.jpg). Alternatief: weide met stel (villa-terras-gezin.jpg) of drone met vijver (park-drone.jpg / hero-vijver.jpg).
+  Let op: WV067 (villa met terras en asfaltweg) is een AI-bewerking -> alleen gebruiken met onderschrift "Impressie" [BEVESTIGEN].
+  Alle beelden via absolute URL's. Advies: echte woonkamer/keuken-foto's (net gesourcet) hosten op github.io en in de villakaarten zetten.
+  ================================================================================
+-->
+</body>
+</html>
