@@ -69,10 +69,13 @@
 .wdp .streep .s5{background:var(--blauw);}
 
 /* ---- HERO ---- */
-.wdp .hero{background:var(--teal); color:var(--wit);}
-.wdp .hero-top{display:flex; align-items:center; justify-content:space-between; padding:18px 0;}
-.wdp .wordmark{font-family:'Noe Display',Georgia,serif; font-size:21px; color:var(--wit); letter-spacing:.01em;}
-.wdp .hero-grid{display:grid; grid-template-columns:1fr; gap:26px; padding:8px 0 44px;}
+.wdp .hero{background:var(--teal); color:var(--wit); min-height:100vh; min-height:100svh; display:flex; flex-direction:column;}
+.wdp .hero > .wrap{flex:1 0 auto; display:flex; flex-direction:column;}
+.wdp .hero-top{display:flex; align-items:center; justify-content:space-between; gap:16px; padding:18px 0; border-bottom:1px solid rgba(255,255,255,.15);}
+.wdp .wordmark{font-family:'Noe Display',Georgia,serif; font-size:22px; color:var(--wit); letter-spacing:.01em;}
+.wdp .topcta{font:600 14px/1 "Helvetica Neue",Arial; color:var(--wit); border:1.5px solid rgba(255,255,255,.42); border-radius:999px; padding:11px 20px; text-decoration:none; white-space:nowrap; transition:background .15s, border-color .15s;}
+.wdp .topcta:hover{background:rgba(255,255,255,.12); border-color:rgba(255,255,255,.72);}
+.wdp .hero-grid{display:grid; grid-template-columns:1fr; gap:26px; margin:auto 0; padding:clamp(20px,4vh,40px) 0;}
 .wdp .hero h1{font-size:34px; margin-bottom:14px;}
 .wdp .hero .sub{font-size:19px; color:rgba(255,255,255,.88); margin-bottom:22px; max-width:30em;}
 .wdp .vinkjes{list-style:none; display:grid; gap:11px; margin:0 0 26px;}
@@ -177,7 +180,7 @@
 /* ================= DESKTOP ================= */
 @media(min-width:768px){
   .wdp .sec{padding:76px 0;}
-  .wdp .hero-grid{grid-template-columns:1.05fr .95fr; gap:40px; align-items:center; padding:20px 0 60px;}
+  .wdp .hero-grid{grid-template-columns:1.05fr .95fr; gap:48px; align-items:center; margin:auto 0; padding:clamp(24px,5vh,56px) 0;}
   .wdp .hero h1{font-size:46px;}
   .wdp h2{font-size:34px;}
   .wdp .stappen{grid-template-columns:repeat(3,1fr);}
@@ -228,6 +231,7 @@
     <div class="hero-top">
       <!-- [BEVESTIGEN: logo-white.svg hier plaatsen] -->
       <span class="wordmark">De Wielsche Dreef</span>
+      <a href="#brochure" class="topcta">Brochure aanvragen</a>
     </div>
     <div class="hero-grid">
       <div>
