@@ -16,6 +16,7 @@
   ================================================================
 -->
 <style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 /* ---- Noe Display (koppen) ---- */
 @font-face{
   font-family:'Noe Display';
@@ -25,12 +26,12 @@
 
 /* ================= WDP SCOPE ================= */
 .wdp{
-  --teal:#18403D; --teal-deep:#102E2C;
-  --goud:#D4A156; --mint:#CFE7E5; --groen:#0A7C73;
+  --teal:#006059; --teal-deep:#00423D;
+  --goud:#5C4A32; --mint:#E6F4F3; --groen:#00857A;
   --terra:#BE5748; --blauw:#284284;
-  --grond:#FAF9F6; --tekst:#2B3634; --wit:#FFFFFF;
+  --grond:#FAF8F4; --tekst:#1A1A1A; --wit:#FFFFFF;
   --maxw:1120px;
-  font-family:"Helvetica Neue",Arial,sans-serif;
+  font-family:'Inter',"Helvetica Neue",Arial,sans-serif;
   font-size:17px; line-height:1.6; color:var(--tekst);
   background:var(--grond);
   -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
@@ -43,18 +44,18 @@
 }
 .wdp a{color:var(--groen); text-decoration:none;}
 .wdp .wrap{max-width:var(--maxw); margin:0 auto; padding:0 20px;}
-.wdp .sec{padding:56px 0;}
+.wdp .sec{padding:40px 0;}
 
 /* ---- knoppen ---- */
 .wdp .btn{
   display:inline-block; background:var(--groen); color:var(--wit);
-  font:600 17px/1 "Helvetica Neue",Arial,sans-serif;
+  font:600 17px/1 'Inter',"Helvetica Neue",Arial,sans-serif;
   padding:17px 30px; border-radius:4px; min-height:52px;
   border:0; cursor:pointer; text-align:center; transition:background .15s;
 }
 .wdp .btn:hover{background:#0b665f;}
-.wdp .btn-goud{background:var(--goud); color:var(--teal-deep);}
-.wdp .btn-goud:hover{background:#c69244;}
+.wdp .btn-goud{background:var(--groen); color:var(--wit);}
+.wdp .btn-goud:hover{background:var(--teal);}
 .wdp .btn-ghost{background:transparent; color:var(--wit); border:1.5px solid rgba(255,255,255,.55);}
 .wdp .vrijblijvend{font-size:14px; color:#6c7a77; margin-top:12px;}
 .wdp .hero .vrijblijvend{color:rgba(255,255,255,.75);}
@@ -62,31 +63,43 @@
 /* ---- 5-kleuren streep ---- */
 .wdp .streep{display:flex; height:7px; width:100%;}
 .wdp .streep span{flex:1 1 20%;}
-.wdp .streep .s1{background:var(--goud);}
-.wdp .streep .s2{background:var(--terra);}
+.wdp .streep .s1{background:var(--groen);}
+.wdp .streep .s2{background:var(--teal);}
 .wdp .streep .s3{background:var(--mint);}
-.wdp .streep .s4{background:var(--groen);}
-.wdp .streep .s5{background:var(--blauw);}
+.wdp .streep .s4{background:var(--goud);}
+.wdp .streep .s5{background:var(--teal-deep);}
+
+/* ---- SITE HEADER (wit, sticky) ---- */
+.wdp .site-head{position:sticky; top:0; z-index:40; background:var(--wit); border-bottom:1px solid var(--border);}
+.wdp .head-in{max-width:var(--maxw); margin:0 auto; display:flex; align-items:center; justify-content:space-between; gap:16px; padding:13px 20px;}
+.wdp .logo-dark{height:46px; width:auto; display:block;}
+.wdp .btn-head{padding:12px 24px; min-height:0; font-size:15px;}
+
+/* ---- TOPBAR (teal contextbalk) ---- */
+.wdp .topbar{background:var(--groen); color:var(--wit);}
+.wdp .topbar-in{max-width:var(--maxw); margin:0 auto; display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:6px 18px; padding:11px 20px; font-size:15px; text-align:center;}
+.wdp .topbar-txt{font-weight:600;}
+.wdp .topbar-link{color:var(--wit); font-weight:700; text-decoration:underline; text-underline-offset:3px; white-space:nowrap;}
 
 /* ---- HERO ---- */
-.wdp .hero{background:var(--teal); color:var(--wit); min-height:100vh; min-height:100svh; display:flex; flex-direction:column;}
-.wdp .hero > .wrap{flex:1 0 auto; display:flex; flex-direction:column;}
-.wdp .hero-top{display:flex; align-items:center; justify-content:space-between; gap:16px; padding:18px 0; border-bottom:1px solid rgba(255,255,255,.15);}
-.wdp .wordmark{font-family:'Noe Display',Georgia,serif; font-size:22px; color:var(--wit); letter-spacing:.01em;}
-.wdp .topcta{font:600 14px/1 "Helvetica Neue",Arial; color:var(--wit); border:1.5px solid rgba(255,255,255,.42); border-radius:999px; padding:11px 20px; text-decoration:none; white-space:nowrap; transition:background .15s, border-color .15s;}
-.wdp .topcta:hover{background:rgba(255,255,255,.12); border-color:rgba(255,255,255,.72);}
-.wdp .hero-grid{display:grid; grid-template-columns:1fr; gap:26px; margin:auto 0; padding:clamp(20px,4vh,40px) 0;}
-.wdp .hero h1{font-size:34px; margin-bottom:14px;}
-.wdp .hero .sub{font-size:19px; color:rgba(255,255,255,.88); margin-bottom:22px; max-width:30em;}
-.wdp .vinkjes{list-style:none; display:grid; gap:11px; margin:0 0 26px;}
-.wdp .vinkjes li{display:flex; align-items:flex-start; gap:11px; font-size:16.5px;}
+.wdp .hero{position:relative; background:url('https://rubenkraan-droid.github.io/wielsche-dreef-landingpage/images/hero-emigratie-villa.jpg') right center/auto 100% no-repeat var(--teal-deep); color:var(--wit); display:flex; align-items:center; min-height:min(90vh,780px);}
+.wdp .hero::before{content:""; position:absolute; inset:0; background:linear-gradient(90deg, rgba(0,66,61,1) 0%, rgba(0,66,61,1) 33%, rgba(0,66,61,.80) 50%, rgba(0,66,61,.35) 72%, rgba(0,66,61,.08) 90%, rgba(0,66,61,0) 100%);}
+.wdp .hero-in{position:relative; z-index:2; width:100%; max-width:var(--maxw); margin:0 auto; padding:clamp(40px,8vh,96px) 20px;}
+.wdp .hero-in > *{max-width:600px;}
+.wdp .pill{display:inline-block; background:var(--groen); color:var(--wit); font:700 12.5px/1 'Inter',sans-serif; letter-spacing:.1em; text-transform:uppercase; padding:9px 15px; border-radius:999px; margin-bottom:22px;}
+.wdp .hero h1{font-size:clamp(34px,4.6vw,56px); line-height:1.04; margin-bottom:18px; color:var(--wit);}
+.wdp .hero .sub{font-size:clamp(18px,2.1vw,22px); color:rgba(255,255,255,.92); margin-bottom:22px; max-width:30em; line-height:1.5;}
+.wdp .vinkjes{list-style:none; display:grid; gap:10px; margin:0 0 20px;}
+.wdp .vinkjes li{display:flex; align-items:flex-start; gap:11px; font-size:17px;}
 .wdp .vinkjes .vink{flex:none; width:22px; height:22px; margin-top:1px;}
-.wdp .hero-foto{border-radius:6px; overflow:hidden; box-shadow:0 18px 40px rgba(0,0,0,.28);}
-.wdp .hero-foto img{width:100%; height:100%; object-fit:cover; aspect-ratio:4/3;}
+.wdp .hero-note{font-size:14.5px; color:rgba(255,255,255,.80); margin:0 0 24px; max-width:34em; line-height:1.45;}
+.wdp .hero-cta{display:flex; align-items:center; gap:18px 22px; flex-wrap:wrap;}
+.wdp .hero-cta .btn{padding:17px 34px; font-size:18px;}
+.wdp .hero-cta .vrijblijvend{margin:0; color:rgba(255,255,255,.82);}
 
 /* ---- sectie-koppen ---- */
-.wdp .eyebrow{font:600 13px/1 "Helvetica Neue",Arial,sans-serif; letter-spacing:.14em; text-transform:uppercase; color:var(--groen); margin-bottom:14px;}
-.wdp .hero .eyebrow{color:var(--goud);}
+.wdp .eyebrow{font:600 13px/1 'Inter',"Helvetica Neue",Arial,sans-serif; letter-spacing:.14em; text-transform:uppercase; color:var(--groen); margin-bottom:14px;}
+.wdp .hero .eyebrow{color:var(--mint);}
 .wdp h2{font-size:28px; margin-bottom:16px;}
 .wdp .lead{font-size:19px; max-width:42em;}
 
@@ -99,14 +112,14 @@
 .wdp .stap{background:var(--wit); border:1px solid #e7e2da; border-radius:6px; padding:26px;}
 .wdp .stap .ico{width:42px; height:42px; color:var(--groen); margin-bottom:14px;}
 .wdp .stap h3{font-size:20px; margin-bottom:8px;}
-.wdp .stap .num{font:600 13px/1 "Helvetica Neue",Arial; letter-spacing:.1em; color:var(--goud); text-transform:uppercase; margin-bottom:10px;}
+.wdp .stap .num{font:600 13px/1 'Inter',"Helvetica Neue",Arial; letter-spacing:.1em; color:var(--goud); text-transform:uppercase; margin-bottom:10px;}
 
 /* ---- tijdlijn ---- */
 .wdp .jaar{background:var(--teal-deep); color:var(--wit);}
 .wdp .jaar h2{color:var(--wit);}
 .wdp .maanden{display:grid; grid-template-columns:repeat(2,1fr); gap:10px; margin-top:26px;}
 .wdp .maand{background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.12); border-radius:5px; padding:13px 14px;}
-.wdp .maand .m{font:600 12px/1 "Helvetica Neue",Arial; letter-spacing:.08em; text-transform:uppercase; color:var(--goud); margin-bottom:6px;}
+.wdp .maand .m{font:600 12px/1 'Inter',"Helvetica Neue",Arial; letter-spacing:.08em; text-transform:uppercase; color:var(--goud); margin-bottom:6px;}
 .wdp .maand .w{font-size:15px; color:rgba(255,255,255,.9);}
 .wdp .maand.zelf{background:rgba(212,161,86,.18); border-color:rgba(212,161,86,.45);}
 .wdp .jaar .noot{margin-top:18px; font-size:14.5px; color:rgba(255,255,255,.7); max-width:44em;}
@@ -117,13 +130,13 @@
 .wdp .villa{background:var(--wit); border-radius:8px; overflow:hidden; box-shadow:0 6px 20px rgba(24,64,61,.08);}
 .wdp .villa img{width:100%; height:230px; object-fit:cover;}
 .wdp .villa-body{padding:24px;}
-.wdp .villa .type{font:600 12px/1 "Helvetica Neue",Arial; letter-spacing:.1em; text-transform:uppercase; color:var(--groen); margin-bottom:8px;}
+.wdp .villa .type{font:600 12px/1 'Inter',"Helvetica Neue",Arial; letter-spacing:.1em; text-transform:uppercase; color:var(--groen); margin-bottom:8px;}
 .wdp .villa h3{font-size:23px; margin-bottom:10px;}
 .wdp .villa ul{list-style:none; display:grid; gap:9px; margin:14px 0 18px;}
 .wdp .villa li{display:flex; gap:9px; font-size:16px; align-items:flex-start;}
 .wdp .villa li .vink{flex:none; width:19px; height:19px; margin-top:2px; color:var(--goud);}
 .wdp .vanaf{font-family:'Noe Display',Georgia,serif; font-size:22px; color:var(--teal);}
-.wdp .ph{background:#fff6e6; border:1px dashed var(--goud); color:#8a6d33; padding:2px 7px; border-radius:3px; font-size:14px; font-family:"Helvetica Neue",Arial;}
+.wdp .ph{background:#fff6e6; border:1px dashed var(--goud); color:#8a6d33; padding:2px 7px; border-radius:3px; font-size:14px; font-family:'Inter',"Helvetica Neue",Arial;}
 
 /* ---- waarom geen chalet ---- */
 .wdp .waarom-grid{display:grid; grid-template-columns:1fr; gap:18px; margin-top:26px;}
@@ -145,7 +158,7 @@
 /* ---- FAQ ---- */
 .wdp .faq{background:var(--grond);}
 .wdp details{background:var(--wit); border:1px solid #e7e2da; border-radius:6px; margin-bottom:12px; overflow:hidden;}
-.wdp summary{cursor:pointer; list-style:none; padding:18px 22px; font:600 18px/1.3 "Helvetica Neue",Arial; display:flex; justify-content:space-between; gap:16px; align-items:center;}
+.wdp summary{cursor:pointer; list-style:none; padding:18px 22px; font:600 18px/1.3 'Inter',"Helvetica Neue",Arial; display:flex; justify-content:space-between; gap:16px; align-items:center;}
 .wdp summary::-webkit-details-marker{display:none;}
 .wdp summary .plus{flex:none; width:20px; height:20px; color:var(--groen); transition:transform .2s;}
 .wdp details[open] summary .plus{transform:rotate(45deg);}
@@ -158,7 +171,7 @@
 .wdp .ghl-slot{border:1px dashed var(--groen); border-radius:6px; padding:22px; background:#f4faf9; color:#3c5a56; font-size:15px; text-align:center;}
 .wdp .form-dummy{display:grid; gap:12px; margin-top:16px;}
 .wdp .form-dummy label{font-size:14px; font-weight:600;}
-.wdp .form-dummy input,.wdp .form-dummy select{width:100%; padding:13px 14px; border:1px solid #cdd6d4; border-radius:4px; font:16px "Helvetica Neue",Arial; min-height:48px;}
+.wdp .form-dummy input,.wdp .form-dummy select{width:100%; padding:13px 14px; border:1px solid #cdd6d4; border-radius:4px; font:16px 'Inter',"Helvetica Neue",Arial; min-height:48px;}
 .wdp .video-optie{margin-top:18px; padding:16px; background:#f4faf9; border-radius:6px; font-size:15.5px;}
 
 /* ---- na verzenden ---- */
@@ -179,9 +192,7 @@
 
 /* ================= DESKTOP ================= */
 @media(min-width:768px){
-  .wdp .sec{padding:76px 0;}
-  .wdp .hero-grid{grid-template-columns:1.05fr .95fr; gap:48px; align-items:center; margin:auto 0; padding:clamp(24px,5vh,56px) 0;}
-  .wdp .hero h1{font-size:46px;}
+  .wdp .sec{padding:52px 0;}
   .wdp h2{font-size:34px;}
   .wdp .stappen{grid-template-columns:repeat(3,1fr);}
   .wdp .maanden{grid-template-columns:repeat(4,1fr);}
@@ -202,20 +213,20 @@
 .wdp .woning-card:hover{box-shadow:0 14px 30px rgba(24,64,61,.17); transform:translateY(-2px);}
 .wdp .woning-card:focus-visible{outline:3px solid var(--goud); outline-offset:3px;}
 .wdp .villa{position:relative;}
-.wdp .foto-hint{position:absolute; top:12px; right:12px; z-index:2; background:rgba(16,46,44,.82); color:#fff; font:600 12px/1 "Helvetica Neue",Arial; padding:7px 11px; border-radius:999px; display:inline-flex; align-items:center; gap:6px;}
+.wdp .foto-hint{position:absolute; top:12px; right:12px; z-index:2; background:rgba(16,46,44,.82); color:#fff; font:600 12px/1 'Inter',"Helvetica Neue",Arial; padding:7px 11px; border-radius:999px; display:inline-flex; align-items:center; gap:6px;}
 .wdp .foto-hint svg{width:13px; height:13px;}
 /* Parkgrid (klikbare beelden) */
 .wdp .parkgrid{display:grid; grid-template-columns:repeat(auto-fit,minmax(175px,1fr)); gap:10px; margin-top:24px;}
 .wdp .fac-item{position:relative; margin:0; cursor:zoom-in; border-radius:6px; overflow:hidden;}
 .wdp .fac-item img{width:100%; height:190px; object-fit:cover; display:block;}
-.wdp .fac-item figcaption{position:absolute; left:0; right:0; bottom:0; padding:22px 12px 11px; color:#fff; font:600 13px/1.25 "Helvetica Neue",Arial; background:linear-gradient(transparent, rgba(16,46,44,.82));}
+.wdp .fac-item figcaption{position:absolute; left:0; right:0; bottom:0; padding:22px 12px 11px; color:#fff; font:600 13px/1.25 'Inter',"Helvetica Neue",Arial; background:linear-gradient(transparent, rgba(16,46,44,.82));}
 .wdp .fac-item:focus-visible{outline:3px solid var(--goud); outline-offset:2px;}
 /* Lightbox */
 .wdp-lightbox{display:none; position:fixed; inset:0; z-index:99999; background:rgba(16,46,44,.95); align-items:center; justify-content:center;}
 .wdp-lightbox[open]{display:flex;}
 .wdp-lightbox img{max-width:92vw; max-height:78vh; object-fit:contain; border-radius:4px; cursor:zoom-in;}
 .wdp-lightbox img.lb-zoom{max-width:none; max-height:none; width:auto; cursor:zoom-out;}
-.wdp-lightbox .lb-bijschrift{position:absolute; bottom:20px; left:50%; transform:translateX(-50%); color:#fff; font:500 15px/1.3 "Helvetica Neue",Arial; text-align:center; max-width:90%;}
+.wdp-lightbox .lb-bijschrift{position:absolute; bottom:20px; left:50%; transform:translateX(-50%); color:#fff; font:500 15px/1.3 'Inter',"Helvetica Neue",Arial; text-align:center; max-width:90%;}
 .wdp-lightbox button{position:absolute; background:rgba(255,255,255,.15); color:#fff; border:0; width:48px; height:48px; border-radius:999px; font-size:26px; line-height:1; cursor:pointer; display:flex; align-items:center; justify-content:center;}
 .wdp-lightbox button:hover{background:rgba(255,255,255,.28);}
 .wdp-lightbox .lb-sluit{top:18px; right:18px;}
@@ -227,33 +238,39 @@
 <div class="wdp">
 
 <!-- ===================== HERO  (droomuitkomst + herkenning advertentie) ===================== -->
+<!-- ===================== SITE HEADER (wit, sticky) ===================== -->
+<header class="site-head">
+  <div class="head-in">
+    <img class="logo-dark" src="https://dewielschedreef.nl/wp-content/uploads/2024/09/Frame-13.svg" alt="De Wielsche Dreef" width="150" height="66" />
+    <a href="#brochure" class="btn btn-goud btn-head">Ontvang de brochure</a>
+  </div>
+</header>
+
+<!-- ===================== TOPBAR (teal contextbalk) ===================== -->
+<div class="topbar">
+  <div class="topbar-in">
+    <span class="topbar-txt">Nieuwbouw op eigen grond in Eck en Wiel &middot; Verhuurd als u weg bent</span>
+    <a href="#brochure" class="topbar-link">Ontvang de brochure &rarr;</a>
+  </div>
+</div>
+
+<!-- ===================== HERO  (droomuitkomst + herkenning advertentie) ===================== -->
 <header class="hero">
-  <div class="wrap">
-    <div class="hero-top">
-      <img class="logo" src="https://rubenkraan-droid.github.io/wielsche-dreef-landingpage/images/logo-wielschedreef-white.svg" alt="De Wielsche Dreef" width="150" height="66" style="height:48px;width:auto;display:block;" />
-      <a href="#brochure" class="topcta">Brochure aanvragen</a>
-    </div>
-    <div class="hero-grid">
-      <div>
-        <p class="eyebrow">Vakantievilla in de Betuwe</p>
-        <h1>Emigreren zonder Nederland te verliezen? Koop een vakantiewoning in de Betuwe.</h1>
-        <p class="sub">Een eigen plek om naar terug te komen, verhuurd als u weg bent.</p>
-        <ul class="vinkjes">
-          <li><svg class="vink" viewBox="0 0 24 24" fill="none" stroke="#D4A156" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Maximaal 90 dagen per jaar zelf gebruiken</span></li>
-          <li><svg class="vink" viewBox="0 0 24 24" fill="none" stroke="#D4A156" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Waardeopbouw</span></li>
-          <li><svg class="vink" viewBox="0 0 24 24" fill="none" stroke="#D4A156" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Eigen grond, geen erfpacht</span></li>
-          <li><svg class="vink" viewBox="0 0 24 24" fill="none" stroke="#D4A156" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Onderhoud en schoonmaak geregeld</span></li>
-        </ul>
-        <a href="#brochure" class="btn btn-goud">Ontvang de brochure</a>
-        <p class="vrijblijvend">Vrijblijvend. U zit nergens aan vast.</p>
-      </div>
-      <div class="hero-foto">
-        <!-- BEELD: vrijstaande vakantievilla, gelijkvloers plat dak. -->
-        <img src="https://dewielschedreef.nl/wp-content/uploads/2025/08/De-Wielsche-Dreef-4p-C-scaled.jpg" alt="Vrijstaande vakantievilla op De Wielsche Dreef in de Betuwe" width="800" height="600" />
-      </div>
+  <div class="hero-in">
+    <span class="pill">Vakantievilla in de Betuwe</span>
+    <h1>Emigreren zonder Nederland te verliezen? Koop een vakantiewoning in de Betuwe.</h1>
+    <p class="sub">Een eigen plek om naar terug te komen, verhuurd als u weg bent.</p>
+    <ul class="vinkjes">
+      <li><svg class="vink" viewBox="0 0 24 24" fill="none" stroke="#E6F4F3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Waardeopbouw</span></li>
+      <li><svg class="vink" viewBox="0 0 24 24" fill="none" stroke="#E6F4F3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Eigen grond, geen erfpacht</span></li>
+      <li><svg class="vink" viewBox="0 0 24 24" fill="none" stroke="#E6F4F3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Onderhoud en schoonmaak geregeld</span></li>
+    </ul>
+    <p class="hero-note">Let op: permanent wonen is niet toegestaan. U gebruikt de woning maximaal 90 dagen per jaar.</p>
+    <div class="hero-cta">
+      <a href="#brochure" class="btn btn-goud">Ontvang de brochure</a>
+      <span class="vrijblijvend">Vrijblijvend. U zit nergens aan vast.</span>
     </div>
   </div>
-  <div class="streep"><span class="s1"></span><span class="s2"></span><span class="s3"></span><span class="s4"></span><span class="s5"></span></div>
 </header>
 
 <!-- ===================== BEELDSTROOK  (droomuitkomst: meteen beeld) ===================== -->
@@ -321,6 +338,7 @@
       <div class="maand zelf"><div class="m">Dec</div><div class="w">Zelf, feestdagen</div></div>
     </div>
     <p class="noot">Dit is een voorbeeld. U legt uw periodes in overleg met de verhuurorganisatie vast. Er zijn geen beperkingen in het hoogseizoen: ook de zomer en de feestdagen kunt u zelf gebruiken.</p>
+    <p class="noot">In sommige villa's is er een afsluitbare eigenaarskluis. Daarin bergt u persoonlijke spullen en bijvoorbeeld uw eigen topper veilig op terwijl de villa verhuurd wordt.</p>
   </div>
 </section>
 
