@@ -565,16 +565,16 @@
   ══════════════════════════════════════════════════════════
   -->
 
-  <!-- VERKOOPWEEKEND-DATUM (automatisch): anker vr 7 aug 2026, elke 3 weken, omslag op zaterdag. -->
+  <!-- VERKOOPWEEKEND-DATUM (automatisch): eenmalig vr 8 jan 2027, daarna vanaf vr 22 jan 2027 elke 3 weken, omslag op zaterdag. -->
   <script>
     (function () {
       var MND=['januari','februari','maart','april','mei','juni','juli','augustus','september','oktober','november','december'];
-      var CYCLE=21, anker=new Date(2027,0,8); anker.setHours(0,0,0,0);
+      var CYCLE=21, anker=new Date(2027,0,22), extra=new Date(2027,0,8); anker.setHours(0,0,0,0); extra.setHours(0,0,0,0);
       var nu=new Date(); nu.setHours(0,0,0,0);
       function vrijdag(k){var d=new Date(anker); d.setDate(d.getDate()+k*CYCLE); return d;}
       var k=Math.floor((nu-anker)/86400000/CYCLE); if(k<0)k=0;
       while(vrijdag(k)<nu)k++;
-      var vr=new Date(anker); vr.setDate(vr.getDate()+k*CYCLE);
+      var vr=new Date(anker); vr.setDate(vr.getDate()+k*CYCLE); if(nu<=extra) vr=new Date(extra);
       var za=new Date(vr); za.setDate(za.getDate()+1);
       var tekst;
       if(vr.getMonth()===za.getMonth()&&vr.getFullYear()===za.getFullYear()) tekst=vr.getDate()+' & '+za.getDate()+' '+MND[za.getMonth()]+' '+za.getFullYear();
