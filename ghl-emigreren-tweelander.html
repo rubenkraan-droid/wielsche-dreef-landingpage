@@ -57,7 +57,8 @@
 .wdp .btn-goud{background:var(--groen); color:var(--wit);}
 .wdp .btn-goud:hover{background:var(--teal);}
 .wdp .btn-ghost{background:transparent; color:var(--wit); border:1.5px solid rgba(255,255,255,.55);}
-.wdp .vrijblijvend{font-size:14px; color:#6c7a77; margin-top:12px;}
+.wdp .vrijblijvend{font-size:14px; color:#4A5553; margin-top:12px;}
+.wdp .afstand .vrijblijvend,.wdp .jaar .vrijblijvend{color:rgba(255,255,255,.85);}
 .wdp .hero .vrijblijvend{color:rgba(255,255,255,.75);}
 
 /* ---- 5-kleuren streep ---- */
@@ -92,13 +93,18 @@
 .wdp .vinkjes{list-style:none; display:grid; gap:10px; margin:0 0 20px;}
 .wdp .vinkjes li{display:flex; align-items:flex-start; gap:11px; font-size:17px;}
 .wdp .vinkjes .vink{flex:none; width:22px; height:22px; margin-top:1px;}
-.wdp .hero-note{font-size:14.5px; color:rgba(255,255,255,.80); margin:0 0 24px; max-width:34em; line-height:1.45;}
+.wdp .hero-note{display:flex; align-items:flex-start; gap:12px; background:var(--mint); border-left:5px solid var(--teal); border-radius:6px; padding:15px 18px; margin:6px 0 28px; max-width:34em; color:var(--teal-deep); font-size:17px; line-height:1.45; box-shadow:0 6px 18px rgba(0,0,0,.18);}
+.wdp .hero-note .ico-let{flex:none; width:24px; height:24px; margin-top:1px; color:var(--teal);}
+.wdp .hero-note strong{display:block; font-weight:700; font-size:17.5px; margin-bottom:2px; color:var(--teal-deep);}
 .wdp .hero-cta{display:flex; align-items:center; gap:18px 22px; flex-wrap:wrap;}
 .wdp .hero-cta .btn{padding:17px 34px; font-size:18px;}
 .wdp .hero-cta .vrijblijvend{margin:0; color:rgba(255,255,255,.82);}
+.wdp .hero-vd{display:inline-flex; align-items:center; gap:10px; margin:24px 0 0; padding:10px 18px; border:1px solid rgba(230,244,243,.45); border-radius:999px; background:rgba(0,66,61,.55); color:var(--wit); font-size:15.5px; line-height:1.35;}
+.wdp .hero-vd .ico-vd{flex:none; width:20px; height:20px; color:var(--mint);}
+.wdp .hero-vd strong{color:var(--mint); white-space:nowrap;}
 
 /* ---- sectie-koppen ---- */
-.wdp .eyebrow{font:600 13px/1 'Inter',"Helvetica Neue",Arial,sans-serif; letter-spacing:.14em; text-transform:uppercase; color:var(--groen); margin-bottom:14px;}
+.wdp .eyebrow{font:600 13px/1 'Inter',"Helvetica Neue",Arial,sans-serif; letter-spacing:.14em; text-transform:uppercase; color:var(--teal); margin-bottom:14px;}
 .wdp .hero .eyebrow{color:var(--mint);}
 .wdp h2{font-size:28px; margin-bottom:16px;}
 .wdp .lead{font-size:19px; max-width:42em;}
@@ -119,9 +125,11 @@
 .wdp .jaar h2{color:var(--wit);}
 .wdp .maanden{display:grid; grid-template-columns:repeat(2,1fr); gap:10px; margin-top:26px;}
 .wdp .maand{background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.12); border-radius:5px; padding:13px 14px;}
-.wdp .maand .m{font:600 12px/1 'Inter',"Helvetica Neue",Arial; letter-spacing:.08em; text-transform:uppercase; color:var(--goud); margin-bottom:6px;}
+.wdp .maand .m{font:600 12px/1 'Inter',"Helvetica Neue",Arial; letter-spacing:.08em; text-transform:uppercase; color:var(--mint); margin-bottom:6px;}
 .wdp .maand .w{font-size:15px; color:rgba(255,255,255,.9);}
-.wdp .maand.zelf{background:rgba(212,161,86,.18); border-color:rgba(212,161,86,.45);}
+.wdp .maand.zelf{background:var(--mint); border-color:var(--mint);}
+.wdp .maand.zelf .m{color:var(--teal);}
+.wdp .maand.zelf .w{color:var(--teal-deep); font-weight:600;}
 .wdp .jaar .noot{margin-top:18px; font-size:14.5px; color:rgba(255,255,255,.7); max-width:44em;}
 
 /* ---- villa's ---- */
@@ -153,7 +161,7 @@
 .wdp .afstand h2{color:var(--wit);}
 .wdp .afstand ul{list-style:none; display:grid; gap:12px; margin-top:22px; max-width:40em;}
 .wdp .afstand li{display:flex; gap:11px; align-items:flex-start;}
-.wdp .afstand li .vink{flex:none; width:22px; height:22px; color:var(--goud); margin-top:1px;}
+.wdp .afstand li .vink{flex:none; width:22px; height:22px; color:var(--mint); margin-top:1px;}
 
 /* ---- FAQ ---- */
 .wdp .faq{background:var(--grond);}
@@ -168,6 +176,10 @@
 .wdp .form-sec{background:var(--mint);}
 .wdp .form-card{background:var(--wit); border-radius:8px; padding:30px 26px; max-width:620px; margin:0 auto; box-shadow:0 10px 30px rgba(24,64,61,.1);}
 .wdp .form-card h2{font-size:26px; margin-bottom:8px;}
+.wdp .form-note{margin:0 0 16px; max-width:none; box-shadow:none;}
+.wdp .form-vd{display:flex; gap:10px; align-items:flex-start; font-size:15.5px; color:var(--tekst); margin:0 0 18px;}
+.wdp .form-vd .ico-vd{flex:none; width:22px; height:22px; color:var(--teal); margin-top:1px;}
+.wdp .form-vd strong{color:var(--teal);}
 .wdp .ghl-slot{border:1px dashed var(--groen); border-radius:6px; padding:22px; background:#f4faf9; color:#3c5a56; font-size:15px; text-align:center;}
 .wdp .form-dummy{display:grid; gap:12px; margin-top:16px;}
 .wdp .form-dummy label{font-size:14px; font-weight:600;}
@@ -265,11 +277,12 @@
       <li><svg class="vink" viewBox="0 0 24 24" fill="none" stroke="#E6F4F3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Eigen grond, geen erfpacht</span></li>
       <li><svg class="vink" viewBox="0 0 24 24" fill="none" stroke="#E6F4F3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Onderhoud en schoonmaak geregeld</span></li>
     </ul>
-    <p class="hero-note">Let op: permanent wonen is niet toegestaan. U gebruikt de woning maximaal 90 dagen per jaar.</p>
+    <div class="hero-note" role="note"><svg class="ico-let" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 7v6"/><path d="M12 17h.01"/></svg><div><strong>Let op: permanent wonen is niet toegestaan.</strong>U gebruikt de woning maximaal 90 dagen per jaar.</div></div>
     <div class="hero-cta">
       <a href="#brochure" class="btn btn-goud">Ontvang de brochure</a>
       <span class="vrijblijvend">Vrijblijvend. U zit nergens aan vast.</span>
     </div>
+    <p class="hero-vd"><svg class="ico-vd" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16" rx="2"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/></svg><span>Volgende verkoopdagen op het park: <strong id="vw-datum">8 &amp; 9 januari 2027</strong></span></p>
   </div>
 </header>
 
@@ -320,9 +333,9 @@
 <!-- ===================== EEN JAAR IN DE PRAKTIJK  (tijdsverloop concreet maken) ===================== -->
 <section class="sec jaar">
   <div class="wrap">
-    <p class="eyebrow" style="color:var(--goud)">Een jaar in de praktijk</p>
+    <p class="eyebrow" style="color:var(--mint)">Een jaar in de praktijk</p>
     <h2>U kiest de periodes, de rest van het jaar werkt de villa voor u</h2>
-    <p class="lead" style="color:rgba(255,255,255,.85)">Een voorbeeld van hoe een jaar eruit kan zien. De gouden maanden gebruikt u zelf.</p>
+    <p class="lead" style="color:rgba(255,255,255,.85)">Een voorbeeld van hoe een jaar eruit kan zien. De lichte maanden gebruikt u zelf.</p>
     <div class="maanden">
       <div class="maand"><div class="m">Jan</div><div class="w">Verhuurd</div></div>
       <div class="maand zelf"><div class="m">Feb</div><div class="w">Zelf, voorjaarsweek</div></div>
@@ -360,7 +373,7 @@
             <li><svg class="vink" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Vrijstaand, met kap en verdieping</span></li>
             <li><svg class="vink" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>62 m&#178;, terras 16 m&#178;, op eigen grond zonder erfpacht</span></li>
           </ul>
-          <p class="vanaf">Vanaf &euro; 344.500 <span style="font-size:13px;color:#6c7a77">(excl. btw en inventaris)</span></p>
+          <p class="vanaf">Vanaf &euro; 344.500 <span style="font-size:13px;color:#4A5553">(excl. btw en inventaris)</span></p>
         </div>
       </div>
       <div class="villa woning-card" tabindex="0" role="button" aria-label="Bekijk 6-persoons Comfort, 3 foto's" data-fotos="[{&quot;src&quot;:&quot;https://dewielschedreef.nl/wp-content/uploads/2025/08/De-Wielsche-Dreef-6p-C-scaled.jpg&quot;,&quot;titel&quot;:&quot;6-persoons Comfort: exterieur&quot;},{&quot;src&quot;:&quot;https://rubenkraan-droid.github.io/wielsche-dreef-landingpage/images/echt/echt-woonkamer-6C-b.jpg&quot;,&quot;titel&quot;:&quot;Woonkamer&quot;},{&quot;src&quot;:&quot;https://rubenkraan-droid.github.io/wielsche-dreef-landingpage/images/echt/echt-keuken-6C-b.jpg&quot;,&quot;titel&quot;:&quot;Keuken&quot;}]">
@@ -374,7 +387,7 @@
             <li><svg class="vink" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Vrijstaand, met kap en verdieping</span></li>
             <li><svg class="vink" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>84 m&#178;, terras 20 m&#178;, op eigen grond zonder erfpacht</span></li>
           </ul>
-          <p class="vanaf">Vanaf &euro; 394.500 <span style="font-size:13px;color:#6c7a77">(excl. btw en inventaris)</span></p>
+          <p class="vanaf">Vanaf &euro; 394.500 <span style="font-size:13px;color:#4A5553">(excl. btw en inventaris)</span></p>
         </div>
       </div>
       <div class="villa woning-card" tabindex="0" role="button" aria-label="Bekijk 4-persoons Luxe, 3 foto's" data-fotos="[{&quot;src&quot;:&quot;https://dewielschedreef.nl/wp-content/uploads/2025/08/De-Wielsche-Dreef-4p-L-scaled.jpg&quot;,&quot;titel&quot;:&quot;4-persoons Luxe: exterieur&quot;},{&quot;src&quot;:&quot;https://rubenkraan-droid.github.io/wielsche-dreef-landingpage/images/echt/echt-woonkamer-4L.jpg&quot;,&quot;titel&quot;:&quot;Woonkamer&quot;},{&quot;src&quot;:&quot;https://rubenkraan-droid.github.io/wielsche-dreef-landingpage/images/echt/echt-keuken-4L.jpg&quot;,&quot;titel&quot;:&quot;Keuken&quot;}]">
@@ -388,7 +401,7 @@
             <li><svg class="vink" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Vrijstaand, met kap en verdieping</span></li>
             <li><svg class="vink" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>80 m&#178;, terras 20 m&#178;, op eigen grond zonder erfpacht</span></li>
           </ul>
-          <p class="vanaf">Vanaf &euro; 404.500 <span style="font-size:13px;color:#6c7a77">(excl. btw en inventaris)</span></p>
+          <p class="vanaf">Vanaf &euro; 404.500 <span style="font-size:13px;color:#4A5553">(excl. btw en inventaris)</span></p>
         </div>
       </div>
       <div class="villa woning-card" tabindex="0" role="button" aria-label="Bekijk 6-persoons Luxe, 5 foto's" data-fotos="[{&quot;src&quot;:&quot;https://dewielschedreef.nl/wp-content/uploads/2024/09/De-Wielsche-Dreef-6p-L-scaled.jpg&quot;,&quot;titel&quot;:&quot;6-persoons Luxe: exterieur&quot;},{&quot;src&quot;:&quot;https://rubenkraan-droid.github.io/wielsche-dreef-landingpage/images/echt/echt-woonkamer-6L.jpg&quot;,&quot;titel&quot;:&quot;Woonkamer&quot;},{&quot;src&quot;:&quot;https://rubenkraan-droid.github.io/wielsche-dreef-landingpage/images/echt/echt-keuken-6L.jpg&quot;,&quot;titel&quot;:&quot;Keuken&quot;},{&quot;src&quot;:&quot;https://dewielschedreef.nl/wp-content/uploads/2025/05/6persoonsL-DeWielscheDreef-79-scaled.jpg&quot;,&quot;titel&quot;:&quot;Villa aan het water&quot;},{&quot;src&quot;:&quot;https://dewielschedreef.nl/wp-content/uploads/2025/05/6persoonsL-DeWielscheDreef-77-scaled.jpg&quot;,&quot;titel&quot;:&quot;Eigen terras&quot;}]">
@@ -402,7 +415,7 @@
             <li><svg class="vink" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Vrijstaand, met kap en verdieping</span></li>
             <li><svg class="vink" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>86 m&#178;, terras 23 m&#178;, op eigen grond zonder erfpacht</span></li>
           </ul>
-          <p class="vanaf">Vanaf &euro; 434.500 <span style="font-size:13px;color:#6c7a77">(excl. btw en inventaris)</span></p>
+          <p class="vanaf">Vanaf &euro; 434.500 <span style="font-size:13px;color:#4A5553">(excl. btw en inventaris)</span></p>
         </div>
       </div>
       <div class="villa woning-card" tabindex="0" role="button" aria-label="Bekijk 4-persoons Extra Luxe Wellness, 2 foto's" data-fotos="[{&quot;src&quot;:&quot;https://dewielschedreef.nl/wp-content/uploads/2025/08/De-Wielsche-Dreef-4p-ELW-scaled.jpg&quot;,&quot;titel&quot;:&quot;Extra Luxe Wellness: exterieur&quot;},{&quot;src&quot;:&quot;https://rubenkraan-droid.github.io/wielsche-dreef-landingpage/images/echt/echt-woonkamer-2ELW.jpg&quot;,&quot;titel&quot;:&quot;Woonkamer&quot;}]">
@@ -416,7 +429,7 @@
             <li><svg class="vink" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Vrijstaand, met kap, verdieping en eigen wellness</span></li>
             <li><svg class="vink" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>80 m&#178;, terras 20 m&#178;, op eigen grond zonder erfpacht</span></li>
           </ul>
-          <p class="vanaf">Vanaf &euro; 447.500 <span style="font-size:13px;color:#6c7a77">(excl. btw en inventaris)</span></p>
+          <p class="vanaf">Vanaf &euro; 447.500 <span style="font-size:13px;color:#4A5553">(excl. btw en inventaris)</span></p>
         </div>
       </div>
       <div class="villa woning-card" tabindex="0" role="button" aria-label="Bekijk 4-persoons Comfort Dog, 3 foto's" data-fotos="[{&quot;src&quot;:&quot;https://dewielschedreef.nl/wp-content/uploads/2025/08/De-Wielsche-Dreef-4p-C-scaled.jpg&quot;,&quot;titel&quot;:&quot;4-persoons Comfort Dog: exterieur&quot;},{&quot;src&quot;:&quot;https://rubenkraan-droid.github.io/wielsche-dreef-landingpage/images/echt/echt-woonkamer-6C-a.jpg&quot;,&quot;titel&quot;:&quot;Woonkamer&quot;},{&quot;src&quot;:&quot;https://rubenkraan-droid.github.io/wielsche-dreef-landingpage/images/echt/echt-keuken-6C-a.jpg&quot;,&quot;titel&quot;:&quot;Keuken&quot;}]">
@@ -430,7 +443,7 @@
             <li><svg class="vink" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>De 4-persoons Comfort, hondvriendelijke uitvoering</span></li>
             <li><svg class="vink" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Vrijstaand, op eigen grond zonder erfpacht</span></li>
           </ul>
-          <p class="vanaf">Vanaf &euro; 347.000 <span style="font-size:13px;color:#6c7a77">(excl. btw en inventaris)</span></p>
+          <p class="vanaf">Vanaf &euro; 347.000 <span style="font-size:13px;color:#4A5553">(excl. btw en inventaris)</span></p>
         </div>
       </div>
       <div class="villa woning-card" tabindex="0" role="button" aria-label="Bekijk 6-persoons Comfort Toegankelijk, 3 foto's" data-fotos="[{&quot;src&quot;:&quot;https://dewielschedreef.nl/wp-content/uploads/2025/08/De-Wielsche-Dreef-6p-C-scaled.jpg&quot;,&quot;titel&quot;:&quot;6-persoons Comfort Toegankelijk: exterieur&quot;},{&quot;src&quot;:&quot;https://rubenkraan-droid.github.io/wielsche-dreef-landingpage/images/echt/echt-woonkamer-6C-b.jpg&quot;,&quot;titel&quot;:&quot;Woonkamer&quot;},{&quot;src&quot;:&quot;https://rubenkraan-droid.github.io/wielsche-dreef-landingpage/images/echt/echt-keuken-6C-b.jpg&quot;,&quot;titel&quot;:&quot;Keuken&quot;}]">
@@ -444,7 +457,7 @@
             <li><svg class="vink" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>De 6-persoons Comfort in een toegankelijke, gelijkvloerse uitvoering</span></li>
             <li><svg class="vink" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Vrijstaand, op eigen grond zonder erfpacht</span></li>
           </ul>
-          <p class="vanaf">Vanaf &euro; 399.500 <span style="font-size:13px;color:#6c7a77">(excl. btw en inventaris)</span></p>
+          <p class="vanaf">Vanaf &euro; 399.500 <span style="font-size:13px;color:#4A5553">(excl. btw en inventaris)</span></p>
         </div>
       </div>
     </div>
@@ -501,23 +514,6 @@
   </div>
 </section>
 
-<!-- ===================== REGELEN VANUIT HET BUITENLAND  (moeite/risico omlaag) ===================== -->
-<section class="sec afstand">
-  <div class="wrap">
-    <p class="eyebrow" style="color:var(--goud)">Ook te regelen vanuit het buitenland</p>
-    <h2>U hoeft hier niet voor in Nederland te zijn</h2>
-    <ul>
-      <li><svg class="vink" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Kennismaken kan via een videogesprek, u hoeft niet over te komen.</span></li>
-      <li><svg class="vink" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>De aankoop en de notaris kunnen grotendeels op afstand.</span></li>
-      <li><svg class="vink" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Voor verhuur, onderhoud en schoonmaak hoeft u niet in Nederland te zijn. Dat wordt geregeld.</span></li>
-    </ul>
-    <div style="margin-top:26px">
-      <a href="#brochure" class="btn btn-goud">Ontvang de brochure</a>
-      <p class="vrijblijvend">Vrijblijvend. U zit nergens aan vast.</p>
-    </div>
-  </div>
-</section>
-
 <!-- ===================== FAQ  (bezwaren wegnemen) ===================== -->
 <section class="sec faq">
   <div class="wrap">
@@ -556,6 +552,8 @@
     <div class="form-card">
       <h2>Ontvang de brochure</h2>
       <p style="margin-bottom:18px">Met alle villatypes, de plattegronden en hoe het kopen en verhuren werkt.</p>
+      <div class="hero-note form-note" role="note"><svg class="ico-let" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 7v6"/><path d="M12 17h.01"/></svg><div><strong>Let op: permanent wonen is niet toegestaan en u kunt zich niet inschrijven op dit adres.</strong>U gebruikt de woning maximaal 90 dagen per jaar.</div></div>
+      <p class="form-vd"><svg class="ico-vd" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16" rx="2"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/></svg><span>Liever zelf komen kijken? Volgende verkoopdagen op het park: <strong id="vw-datum-card">8 &amp; 9 januari 2027</strong></span></p>
 
       <!--
         GHL-FORMULIER KOMT HIER.
@@ -653,5 +651,54 @@
   Alle beelden via absolute URL's. Advies: echte woonkamer/keuken-foto's (net gesourcet) hosten op github.io en in de villakaarten zetten.
   ================================================================================
 -->
+  <!-- &#9472;&#9472; VERKOOPWEEKEND-DATUM (automatisch) &#9472;&#9472;
+       Schema: eenmalig vrijdag 8 januari 2027, daarna vanaf vrijdag 22 januari 2027 elke 3 weken (22 jan, 12 feb, 5 mrt, ...).
+       Toont steeds het eerstvolgende vrijdag+zaterdag-weekend in #vw-datum en #vw-datum-card.
+       Alleen de ankerdatum of de cyclus hieronder aanpassen als het schema wijzigt. -->
+  <script>
+    (function () {
+      var MND = ['januari','februari','maart','april','mei','juni','juli',
+                 'augustus','september','oktober','november','december'];
+      var CYCLE = 21;                       // 3 weken
+      var anker = new Date(2027, 0, 22);    // vrijdag 22 januari 2027, daarna elke 3 weken (maand 0-based: 0 = januari)
+      var extra = new Date(2027, 0, 8);     // eenmalig: vrijdag 8 januari 2027
+      anker.setHours(0,0,0,0);
+      var nu = new Date(); nu.setHours(0,0,0,0);
+
+      // Toont het huidige weekend t/m de vrijdag; vanaf de zaterdag het volgende (drempel = de vrijdag).
+      function vrijdag(k){ var d = new Date(anker); d.setDate(d.getDate() + k*CYCLE); return d; }
+      var dagen = Math.floor((nu - anker) / 86400000);
+      var k = Math.floor(dagen / CYCLE);
+      if (k < 0) k = 0;
+      while (vrijdag(k) < nu) k++;          // vrijdag voorbij (zaterdag of later)? naar het volgende weekend
+
+      var vr = new Date(anker); vr.setDate(vr.getDate() + k*CYCLE);
+      extra.setHours(0,0,0,0); if (nu <= extra) vr = new Date(extra);   // eenmalige datum gaat voor
+      var za = new Date(vr);    za.setDate(za.getDate() + 1);
+
+      var lang, kort;
+      if (vr.getMonth() === za.getMonth() && vr.getFullYear() === za.getFullYear()) {
+        lang = vr.getDate() + ' & ' + za.getDate() + ' ' + MND[za.getMonth()] + ' ' + za.getFullYear();
+        kort = vr.getDate() + ' & ' + za.getDate() + ' ' + MND[za.getMonth()];
+      } else if (vr.getFullYear() === za.getFullYear()) {
+        lang = vr.getDate() + ' ' + MND[vr.getMonth()] + ' & ' + za.getDate() + ' ' + MND[za.getMonth()] + ' ' + za.getFullYear();
+        kort = vr.getDate() + ' ' + MND[vr.getMonth()] + ' & ' + za.getDate() + ' ' + MND[za.getMonth()];
+      } else {
+        lang = vr.getDate() + ' ' + MND[vr.getMonth()] + ' ' + vr.getFullYear() + ' & ' + za.getDate() + ' ' + MND[za.getMonth()] + ' ' + za.getFullYear();
+        kort = vr.getDate() + ' ' + MND[vr.getMonth()] + ' & ' + za.getDate() + ' ' + MND[za.getMonth()];
+      }
+
+      // Balk + kaart (via id): volledige datum met jaar.
+      document.querySelectorAll('#vw-datum, #vw-datum-card').forEach(function (el) { el.textContent = lang; });
+
+      // CTA-knoppen met een datum in de tekst (bijv. "Kom kijken op 7 & 8 augustus"): korte notatie zonder jaar.
+      var re = /\d{1,2}\s*&\s*\d{1,2}\s+(?:januari|februari|maart|april|mei|juni|juli|augustus|september|oktober|november|december)(?:\s+\d{4})?/i;
+      document.querySelectorAll('.wd-btn').forEach(function (el) {
+        if (el.children.length === 0 && re.test(el.textContent)) {
+          el.textContent = el.textContent.replace(re, kort);
+        }
+      });
+    })();
+  </script>
 </body>
 </html>
